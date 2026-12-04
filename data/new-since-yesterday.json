@@ -1,6 +1,28 @@
 {
-  "generatedAt": "2026-12-03T07:29:51.639393+00:00",
-  "since": "2026-12-02",
-  "count": 0,
-  "vulnerabilities": []
+  "generatedAt": "2026-12-04T08:02:27.204551+00:00",
+  "since": "2026-12-03",
+  "count": 1,
+  "vulnerabilities": [
+    {
+      "cveID": "CVE-2026-87887",
+      "vendorProject": "Acronis",
+      "product": "Acronis Backup",
+      "technology": "Storage / Backup",
+      "vulnerabilityName": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+      "dateAdded": "2026-12-03",
+      "dueDate": "2026-12-17",
+      "threatSignal": 62,
+      "movement24h": 0,
+      "movement7d": 0,
+      "cvssScore": 7.5,
+      "epss": null,
+      "epssPercentile": null,
+      "knownRansomwareCampaignUse": "Unknown",
+      "networkExploitable": true,
+      "publicExploit": false,
+      "noPrivilegesRequired": true,
+      "shortDescription": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
+      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-87887"
+    }
+  ]
 }
