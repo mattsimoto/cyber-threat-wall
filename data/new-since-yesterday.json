@@ -1,28 +1,6 @@
 {
-  "generatedAt": "2026-12-12T09:42:56.022717+00:00",
-  "since": "2026-12-11",
-  "count": 1,
-  "vulnerabilities": [
-    {
-      "cveID": "CVE-2026-140097",
-      "vendorProject": "Vite",
-      "product": "Vite",
-      "technology": "Other",
-      "vulnerabilityName": "Vite Improper Encoding or Escaping of Output Vulnerability",
-      "dateAdded": "2026-12-11",
-      "dueDate": "2026-12-14",
-      "threatSignal": 67,
-      "movement24h": 0,
-      "movement7d": 0,
-      "cvssScore": 9.1,
-      "epss": 0.0233,
-      "epssPercentile": 0.84358,
-      "knownRansomwareCampaignUse": "Unknown",
-      "networkExploitable": true,
-      "publicExploit": false,
-      "noPrivilegesRequired": true,
-      "shortDescription": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
-      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-140097"
-    }
-  ]
+  "generatedAt": "2026-12-13T04:35:13.595947+00:00",
+  "since": "2026-12-12",
+  "count": 0,
+  "vulnerabilities": []
 }
