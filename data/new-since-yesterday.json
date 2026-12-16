@@ -1,6 +1,49 @@
 {
-  "generatedAt": "2026-12-15T14:03:14.971143+00:00",
-  "since": "2026-12-14",
-  "count": 0,
-  "vulnerabilities": []
+  "generatedAt": "2026-12-16T08:41:25.355656+00:00",
+  "since": "2026-12-15",
+  "count": 2,
+  "vulnerabilities": [
+    {
+      "cveID": "CVE-2026-123903",
+      "vendorProject": "Broadcom",
+      "product": "VMware vCenter Server",
+      "technology": "Cloud / Virtualization",
+      "vulnerabilityName": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+      "dateAdded": "2026-12-15",
+      "dueDate": "2026-12-18",
+      "threatSignal": 73,
+      "movement24h": 0,
+      "movement7d": 0,
+      "cvssScore": 9.8,
+      "epss": 0.20709,
+      "epssPercentile": 0.97637,
+      "knownRansomwareCampaignUse": "Unknown",
+      "networkExploitable": true,
+      "publicExploit": false,
+      "noPrivilegesRequired": true,
+      "shortDescription": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
+      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-123903"
+    },
+    {
+      "cveID": "CVE-2026-142119",
+      "vendorProject": "ONLYOFFICE",
+      "product": "Workspace",
+      "technology": "Enterprise Software",
+      "vulnerabilityName": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+      "dateAdded": "2026-12-15",
+      "dueDate": "2026-12-18",
+      "threatSignal": 70,
+      "movement24h": 0,
+      "movement7d": 0,
+      "cvssScore": 9.8,
+      "epss": 0.05861,
+      "epssPercentile": 0.93503,
+      "knownRansomwareCampaignUse": "Unknown",
+      "networkExploitable": true,
+      "publicExploit": false,
+      "noPrivilegesRequired": true,
+      "shortDescription": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
+      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-142119"
+    }
+  ]
 }
