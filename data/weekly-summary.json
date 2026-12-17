@@ -1,14 +1,10 @@
 {
-  "generatedAt": "2026-12-16T21:11:19.069961+00:00",
-  "periodStart": "2026-12-10",
-  "periodEnd": "2026-12-16",
-  "newKEVs": 34,
-  "ransomwareLinkedNewKEVs": 1,
+  "generatedAt": "2026-12-17T06:02:54.775185+00:00",
+  "periodStart": "2026-12-11",
+  "periodEnd": "2026-12-17",
+  "newKEVs": 29,
+  "ransomwareLinkedNewKEVs": 0,
   "topVendors": [
-    {
-      "vendor": "F5",
-      "count": 3
-    },
     {
       "vendor": "Liferay",
       "count": 3
@@ -26,10 +22,6 @@
       "count": 2
     },
     {
-      "vendor": "Cisco",
-      "count": 2
-    },
-    {
       "vendor": "Veeam",
       "count": 2
     },
@@ -44,20 +36,28 @@
     {
       "vendor": "Vercel",
       "count": 1
+    },
+    {
+      "vendor": "Broadcom",
+      "count": 1
+    },
+    {
+      "vendor": "JetBrains",
+      "count": 1
     }
   ],
   "topTechnologies": [
     {
       "technology": "Other",
-      "count": 14
+      "count": 13
     },
     {
       "technology": "Enterprise Software",
-      "count": 6
+      "count": 4
     },
     {
       "technology": "Network Edge / VPN",
-      "count": 4
+      "count": 3
     },
     {
       "technology": "Identity / Access",
@@ -70,10 +70,6 @@
     {
       "technology": "Web Applications / CMS",
       "count": 2
-    },
-    {
-      "technology": "Developer / CI-CD",
-      "count": 1
     },
     {
       "technology": "Cloud / Virtualization",
@@ -94,8 +90,8 @@
       "dateAdded": "2023-06-23",
       "dueDate": "2023-07-14",
       "threatSignal": 61,
-      "movement24h": 431,
-      "movement7d": 420,
+      "movement24h": -1,
+      "movement7d": 425,
       "cvssScore": 3.9,
       "epss": 0.13638,
       "epssPercentile": 0.96646,
@@ -115,8 +111,8 @@
       "dateAdded": "2025-07-22",
       "dueDate": "2025-08-12",
       "threatSignal": 88,
-      "movement24h": 375,
-      "movement7d": 303,
+      "movement24h": 0,
+      "movement7d": 302,
       "cvssScore": 9.8,
       "epss": 0.92306,
       "epssPercentile": 0.99825,
@@ -136,8 +132,8 @@
       "dateAdded": "2023-09-19",
       "dueDate": "2023-10-10",
       "threatSignal": 66,
-      "movement24h": 29,
-      "movement7d": 286,
+      "movement24h": 0,
+      "movement7d": 291,
       "cvssScore": 8.8,
       "epss": 0.38482,
       "epssPercentile": 0.98636,
@@ -157,8 +153,8 @@
       "dateAdded": "2022-04-15",
       "dueDate": "2022-05-06",
       "threatSignal": 74,
-      "movement24h": -13,
-      "movement7d": 261,
+      "movement24h": -1,
+      "movement7d": 264,
       "cvssScore": 9.8,
       "epss": 0.69354,
       "epssPercentile": 0.99382,
@@ -170,69 +166,6 @@
       "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2010-5330"
     },
     {
-      "cveID": "CVE-2026-72530",
-      "vendorProject": "TrueConf",
-      "product": "Server",
-      "technology": "Enterprise Software",
-      "vulnerabilityName": "TrueConf Server Code Injection Vulnerability",
-      "dateAdded": "2026-08-20",
-      "dueDate": "2026-09-03",
-      "threatSignal": 66,
-      "movement24h": -23,
-      "movement7d": 214,
-      "cvssScore": 9.5,
-      "epss": 0.27466,
-      "epssPercentile": 0.98148,
-      "knownRansomwareCampaignUse": "Unknown",
-      "networkExploitable": true,
-      "publicExploit": true,
-      "noPrivilegesRequired": true,
-      "shortDescription": "TrueConf Server contains a code injection vulnerability that could allow an unauthorized remote attacker with network access via port 4307/TCP to use a specially crafted script to break out of the isolated environment and execute arbitrary code on the host system.",
-      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-72530"
-    },
-    {
-      "cveID": "CVE-2023-25915",
-      "vendorProject": "Danfoss",
-      "product": "AK-SM 800A Series",
-      "technology": "Other",
-      "vulnerabilityName": "Danfoss AK-SM 800A Series Improper Input Validation Vulnerability",
-      "dateAdded": "2026-11-25",
-      "dueDate": "2026-11-28",
-      "threatSignal": 71,
-      "movement24h": -20,
-      "movement7d": 205,
-      "cvssScore": 8.8,
-      "epss": 0.28316,
-      "epssPercentile": 0.98197,
-      "knownRansomwareCampaignUse": "Unknown",
-      "networkExploitable": true,
-      "publicExploit": false,
-      "noPrivilegesRequired": false,
-      "shortDescription": "Danfoss AK-SM 800A Series contains an improper input validation vulnerability that could allow a remote attacker to run arbitrary commands on the affected system.",
-      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2023-25915"
-    },
-    {
-      "cveID": "CVE-2023-25914",
-      "vendorProject": "Danfoss",
-      "product": "AK-SM 800A Series",
-      "technology": "Other",
-      "vulnerabilityName": "Danfoss AK-SM 800A Series Path Traversal Vulnerability",
-      "dateAdded": "2026-11-25",
-      "dueDate": "2026-11-28",
-      "threatSignal": 69,
-      "movement24h": -20,
-      "movement7d": 169,
-      "cvssScore": 8.8,
-      "epss": 0.22055,
-      "epssPercentile": 0.97769,
-      "knownRansomwareCampaignUse": "Unknown",
-      "networkExploitable": true,
-      "publicExploit": false,
-      "noPrivilegesRequired": false,
-      "shortDescription": "Danfoss AK-SM 800A Series contains a path traversal vulnerability that could allow an attacker to access and read underlying server system files via the XML interface.",
-      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2023-25914"
-    },
-    {
       "cveID": "CVE-2026-42897",
       "vendorProject": "Microsoft",
       "product": "Microsoft",
@@ -241,8 +174,8 @@
       "dateAdded": "2026-05-15",
       "dueDate": "2026-05-29",
       "threatSignal": 70,
-      "movement24h": 57,
-      "movement7d": 161,
+      "movement24h": 0,
+      "movement7d": 164,
       "cvssScore": 6.1,
       "epss": 0.77892,
       "epssPercentile": 0.99584,
@@ -262,8 +195,8 @@
       "dateAdded": "2026-09-25",
       "dueDate": "2026-09-28",
       "threatSignal": 65,
-      "movement24h": -31,
-      "movement7d": 153,
+      "movement24h": 2,
+      "movement7d": 162,
       "cvssScore": 6.9,
       "epss": 0.35599,
       "epssPercentile": 0.98527,
@@ -275,28 +208,68 @@
       "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-67279"
     },
     {
-      "cveID": "CVE-2026-88771",
-      "vendorProject": "Citrix",
-      "product": "NetScaler",
-      "technology": "Network Edge / VPN",
-      "vulnerabilityName": "Citrix NetScaler Improper Input Validation Vulnerability",
-      "dateAdded": "2026-09-27",
-      "dueDate": "2026-09-30",
-      "threatSignal": 80,
-      "movement24h": 123,
-      "movement7d": 136,
-      "cvssScore": 9.5,
-      "epss": 0.83116,
-      "epssPercentile": 0.99683,
+      "cveID": "CVE-2026-145693",
+      "vendorProject": "Microsoft",
+      "product": "Exchange Server",
+      "technology": "Email / Collaboration",
+      "vulnerabilityName": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+      "dateAdded": "2026-12-07",
+      "dueDate": "2026-12-10",
+      "threatSignal": 72,
+      "movement24h": -1,
+      "movement7d": 132,
+      "cvssScore": 9.3,
+      "epss": 0.30282,
+      "epssPercentile": 0.98296,
       "knownRansomwareCampaignUse": "Unknown",
       "networkExploitable": true,
       "publicExploit": false,
       "noPrivilegesRequired": true,
-      "shortDescription": "Citrix NetScaler ADC and NetScaler Gateway contain an improper input validation vulnerability that could allow an unauthenticated attacker to execute arbitrary commands.",
-      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-88771"
-    }
-  ],
-  "highestSignals": [
+      "shortDescription": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user.",
+      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-145693"
+    },
+    {
+      "cveID": "CVE-2023-29492",
+      "vendorProject": "Novi Survey",
+      "product": "Novi Survey",
+      "technology": "Other",
+      "vulnerabilityName": "Novi Survey Insecure Deserialization Vulnerability",
+      "dateAdded": "2023-04-13",
+      "dueDate": "2023-05-04",
+      "threatSignal": 64,
+      "movement24h": 1,
+      "movement7d": 128,
+      "cvssScore": 9.8,
+      "epss": 0.218,
+      "epssPercentile": 0.97745,
+      "knownRansomwareCampaignUse": "Unknown",
+      "networkExploitable": true,
+      "publicExploit": false,
+      "noPrivilegesRequired": true,
+      "shortDescription": "Novi Survey contains an insecure deserialization vulnerability that allows remote attackers to execute code on the server in the context of the service account.",
+      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2023-29492"
+    },
+    {
+      "cveID": "CVE-2026-20316",
+      "vendorProject": "Cisco",
+      "product": "Secure Firewall Management Center (FMC)",
+      "technology": "Network Edge / VPN",
+      "vulnerabilityName": "Cisco Secure Firewall Management Center Use of Hard-coded Password Vulnerability",
+      "dateAdded": "2026-07-29",
+      "dueDate": "2026-08-01",
+      "threatSignal": 72,
+      "movement24h": -1,
+      "movement7d": 92,
+      "cvssScore": 5.3,
+      "epss": 0.4253,
+      "epssPercentile": 0.98762,
+      "knownRansomwareCampaignUse": "Known",
+      "networkExploitable": true,
+      "publicExploit": false,
+      "noPrivilegesRequired": true,
+      "shortDescription": "Cisco Secure Firewall Management Center (FMC) formerly known as Firepower Management Center contains a use of hard-coded password vulnerability that could allow an unauthenticated, remote attacker to log in to an affected device using a low-privileged account to access sensitive data within the impacted systems.",
+      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-20316"
+    },
     {
       "cveID": "CVE-2026-142748",
       "vendorProject": "Microsoft",
@@ -305,9 +278,9 @@
       "vulnerabilityName": "Microsoft .NET Framework Code Injection Vulnerability",
       "dateAdded": "2026-12-09",
       "dueDate": "2026-12-12",
-      "threatSignal": 100,
+      "threatSignal": 97,
       "movement24h": 0,
-      "movement7d": 0,
+      "movement7d": 88,
       "cvssScore": 9.8,
       "epss": 0.99986,
       "epssPercentile": 0.99983,
@@ -317,7 +290,9 @@
       "noPrivilegesRequired": true,
       "shortDescription": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
       "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-142748"
-    },
+    }
+  ],
+  "highestSignals": [
     {
       "cveID": "CVE-2022-0342",
       "vendorProject": "Zyxel",
@@ -390,7 +365,7 @@
       "dateAdded": "2026-12-10",
       "dueDate": "2026-12-13",
       "threatSignal": 85,
-      "movement24h": 358,
+      "movement24h": 0,
       "movement7d": 0,
       "cvssScore": 8.1,
       "epss": 0.95761,
@@ -411,7 +386,7 @@
       "dateAdded": "2026-12-10",
       "dueDate": "2026-12-13",
       "threatSignal": 82,
-      "movement24h": 685,
+      "movement24h": 0,
       "movement7d": 0,
       "cvssScore": 9.1,
       "epss": 0.685,
@@ -424,6 +399,27 @@
       "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-136858"
     },
     {
+      "cveID": "CVE-2026-145705",
+      "vendorProject": "Microsoft",
+      "product": "Windows",
+      "technology": "Operating Systems",
+      "vulnerabilityName": "Microsoft Windows Out-of-bounds Read Vulnerability",
+      "dateAdded": "2026-12-16",
+      "dueDate": "2026-12-19",
+      "threatSignal": 79,
+      "movement24h": 0,
+      "movement7d": 0,
+      "cvssScore": 7.5,
+      "epss": 0.76908,
+      "epssPercentile": 0.99562,
+      "knownRansomwareCampaignUse": "Unknown",
+      "networkExploitable": true,
+      "publicExploit": false,
+      "noPrivilegesRequired": true,
+      "shortDescription": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
+      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-145705"
+    },
+    {
       "cveID": "CVE-2026-140097",
       "vendorProject": "Vite",
       "product": "Vite",
@@ -432,7 +428,7 @@
       "dateAdded": "2026-12-11",
       "dueDate": "2026-12-14",
       "threatSignal": 79,
-      "movement24h": 540,
+      "movement24h": -1,
       "movement7d": 0,
       "cvssScore": 9.1,
       "epss": 0.56382,
@@ -453,7 +449,7 @@
       "dateAdded": "2026-12-16",
       "dueDate": "2026-12-30",
       "threatSignal": 78,
-      "movement24h": 0,
+      "movement24h": -1,
       "movement7d": 0,
       "cvssScore": 6.1,
       "epss": 0.97396,
@@ -495,7 +491,7 @@
       "dateAdded": "2026-12-10",
       "dueDate": "2026-12-13",
       "threatSignal": 71,
-      "movement24h": -21,
+      "movement24h": -1,
       "movement7d": 0,
       "cvssScore": 9.8,
       "epss": 0.04002,
@@ -509,11 +505,10 @@
     }
   ],
   "observations": [
-    "CISA added 34 actively exploited vulnerabilities during the last 7 days.",
-    "1 of this week's additions are associated with known ransomware campaigns.",
-    "Other is the most represented technology category among this week's new KEVs (14).",
-    "F5 has the most new KEV entries this week (3).",
-    "CVE-2023-20867 is the largest 7-day rank riser, up 420 positions."
+    "CISA added 29 actively exploited vulnerabilities during the last 7 days.",
+    "Other is the most represented technology category among this week's new KEVs (13).",
+    "Liferay has the most new KEV entries this week (3).",
+    "CVE-2023-20867 is the largest 7-day rank riser, up 425 positions."
   ],
-  "executiveSummary": "CISA added 34 actively exploited vulnerabilities during the last 7 days. 1 of this week's additions are associated with known ransomware campaigns. Other is the most represented technology category among this week's new KEVs (14). F5 has the most new KEV entries this week (3)."
+  "executiveSummary": "CISA added 29 actively exploited vulnerabilities during the last 7 days. Other is the most represented technology category among this week's new KEVs (13). Liferay has the most new KEV entries this week (3). CVE-2023-20867 is the largest 7-day rank riser, up 425 positions."
 }
