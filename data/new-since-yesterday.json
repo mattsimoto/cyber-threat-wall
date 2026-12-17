@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T13:16:43.212693+00:00",
+  "generatedAt": "2026-12-17T22:12:32.243296+00:00",
   "since": "2026-12-16",
-  "count": 1,
+  "count": 3,
   "vulnerabilities": [
     {
       "cveID": "CVE-2026-145705",
@@ -15,14 +15,56 @@
       "movement24h": 0,
       "movement7d": 0,
       "cvssScore": 7.5,
-      "epss": 0.76908,
-      "epssPercentile": 0.99562,
+      "epss": 0.74583,
+      "epssPercentile": 0.99513,
       "knownRansomwareCampaignUse": "Unknown",
       "networkExploitable": true,
       "publicExploit": false,
       "noPrivilegesRequired": true,
       "shortDescription": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
       "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-145705"
+    },
+    {
+      "cveID": "CVE-2026-151754",
+      "vendorProject": "Barracuda Networks",
+      "product": "Email Security Gateway (ESG)",
+      "technology": "Network Edge / VPN",
+      "vulnerabilityName": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+      "dateAdded": "2026-12-17",
+      "dueDate": "2026-12-20",
+      "threatSignal": 67,
+      "movement24h": 0,
+      "movement7d": 0,
+      "cvssScore": 9.2,
+      "epss": 0.01145,
+      "epssPercentile": 0.68357,
+      "knownRansomwareCampaignUse": "Unknown",
+      "networkExploitable": true,
+      "publicExploit": false,
+      "noPrivilegesRequired": true,
+      "shortDescription": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
+      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-151754"
+    },
+    {
+      "cveID": "CVE-2026-154269",
+      "vendorProject": "Drupal",
+      "product": "Core",
+      "technology": "Web Applications / CMS",
+      "vulnerabilityName": "Drupal Core Missing Authorization Vulnerability",
+      "dateAdded": "2026-12-17",
+      "dueDate": "2026-12-20",
+      "threatSignal": 60,
+      "movement24h": 0,
+      "movement7d": 0,
+      "cvssScore": 5.3,
+      "epss": null,
+      "epssPercentile": null,
+      "knownRansomwareCampaignUse": "Unknown",
+      "networkExploitable": true,
+      "publicExploit": false,
+      "noPrivilegesRequired": true,
+      "shortDescription": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
+      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-154269"
     }
   ]
 }
