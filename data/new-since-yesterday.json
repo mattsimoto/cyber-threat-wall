@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:56:00.640983+00:00",
+  "generatedAt": "2026-12-18T22:07:12.223151+00:00",
   "since": "2026-12-17",
   "count": 1,
   "vulnerabilities": [
@@ -15,8 +15,8 @@
       "movement24h": 0,
       "movement7d": 0,
       "cvssScore": 9.5,
-      "epss": null,
-      "epssPercentile": null,
+      "epss": 0.0085,
+      "epssPercentile": 0.60004,
       "knownRansomwareCampaignUse": "Unknown",
       "networkExploitable": true,
       "publicExploit": false,
