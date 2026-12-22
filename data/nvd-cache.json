@@ -18507,7 +18507,7 @@
     "noPrivilegesRequired": true
   },
   "CVE-2014-6352": {
-    "fetchedAt": "2026-11-21T19:22:56.625221+00:00",
+    "fetchedAt": "2026-12-22T14:08:12.768707+00:00",
     "cvssScore": 7.8,
     "cvssVector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
     "cvssVersion": "3.1",
@@ -18519,7 +18519,7 @@
     "noPrivilegesRequired": true
   },
   "CVE-2022-23131": {
-    "fetchedAt": "2026-11-21T19:23:02.988100+00:00",
+    "fetchedAt": "2026-12-22T14:08:19.123495+00:00",
     "cvssScore": 9.8,
     "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "cvssVersion": "3.1",
@@ -18533,7 +18533,7 @@
     "noPrivilegesRequired": true
   },
   "CVE-2022-23134": {
-    "fetchedAt": "2026-11-21T19:23:09.273979+00:00",
+    "fetchedAt": "2026-12-22T14:08:25.440989+00:00",
     "cvssScore": 5.3,
     "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
     "cvssVersion": "3.1",
@@ -18548,7 +18548,7 @@
     "noPrivilegesRequired": true
   },
   "CVE-2022-24086": {
-    "fetchedAt": "2026-11-21T19:23:15.549349+00:00",
+    "fetchedAt": "2026-12-22T14:08:31.750819+00:00",
     "cvssScore": 9.8,
     "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "cvssVersion": "3.1",
@@ -18562,7 +18562,7 @@
     "noPrivilegesRequired": true
   },
   "CVE-2022-0609": {
-    "fetchedAt": "2026-11-21T19:23:21.833295+00:00",
+    "fetchedAt": "2026-12-22T14:08:38.074476+00:00",
     "cvssScore": 8.8,
     "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
     "cvssVersion": "3.1",
@@ -18576,7 +18576,7 @@
     "noPrivilegesRequired": true
   },
   "CVE-2019-0752": {
-    "fetchedAt": "2026-11-22T06:54:21.430912+00:00",
+    "fetchedAt": "2026-12-22T14:08:44.423350+00:00",
     "cvssScore": 7.5,
     "cvssVector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
     "cvssVersion": "3.1",
@@ -18590,7 +18590,7 @@
     "noPrivilegesRequired": true
   },
   "CVE-2018-8174": {
-    "fetchedAt": "2026-11-22T06:54:27.678694+00:00",
+    "fetchedAt": "2026-12-22T14:08:50.773199+00:00",
     "cvssScore": 7.5,
     "cvssVector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
     "cvssVersion": "3.1",
@@ -18604,7 +18604,7 @@
     "noPrivilegesRequired": true
   },
   "CVE-2018-20250": {
-    "fetchedAt": "2026-11-22T06:54:33.918316+00:00",
+    "fetchedAt": "2026-12-22T14:08:57.328259+00:00",
     "cvssScore": 7.8,
     "cvssVector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
     "cvssVersion": "3.1",
@@ -18619,7 +18619,7 @@
     "noPrivilegesRequired": true
   },
   "CVE-2018-15982": {
-    "fetchedAt": "2026-11-22T06:54:40.189548+00:00",
+    "fetchedAt": "2026-12-22T14:09:03.961958+00:00",
     "cvssScore": 7.8,
     "cvssVector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
     "cvssVersion": "3.1",
@@ -18633,7 +18633,7 @@
     "noPrivilegesRequired": true
   },
   "CVE-2017-9841": {
-    "fetchedAt": "2026-11-22T06:54:46.429287+00:00",
+    "fetchedAt": "2026-12-22T14:09:11.295787+00:00",
     "cvssScore": 9.8,
     "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "cvssVersion": "3.1",
@@ -18647,7 +18647,7 @@
     "noPrivilegesRequired": true
   },
   "CVE-2014-1761": {
-    "fetchedAt": "2026-11-22T06:54:52.698021+00:00",
+    "fetchedAt": "2026-12-22T14:09:17.752696+00:00",
     "cvssScore": 7.8,
     "cvssVector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
     "cvssVersion": "3.1",
@@ -18661,7 +18661,7 @@
     "noPrivilegesRequired": true
   },
   "CVE-2013-3906": {
-    "fetchedAt": "2026-11-22T06:54:58.964157+00:00",
+    "fetchedAt": "2026-12-22T14:09:24.139017+00:00",
     "cvssScore": 7.8,
     "cvssVector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
     "cvssVersion": "3.1",
@@ -18675,7 +18675,7 @@
     "noPrivilegesRequired": true
   },
   "CVE-2022-22620": {
-    "fetchedAt": "2026-11-22T06:55:05.206998+00:00",
+    "fetchedAt": "2026-12-22T14:09:30.520014+00:00",
     "cvssScore": 8.8,
     "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
     "cvssVersion": "3.1",
@@ -18689,7 +18689,7 @@
     "noPrivilegesRequired": true
   },
   "CVE-2021-36934": {
-    "fetchedAt": "2026-11-22T06:55:11.508188+00:00",
+    "fetchedAt": "2026-12-22T14:09:36.861359+00:00",
     "cvssScore": 7.8,
     "cvssVector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
     "cvssVersion": "3.1",
@@ -18701,7 +18701,7 @@
     "noPrivilegesRequired": false
   },
   "CVE-2020-0796": {
-    "fetchedAt": "2026-11-22T06:55:17.786600+00:00",
+    "fetchedAt": "2026-12-22T14:09:43.199606+00:00",
     "cvssScore": 10.0,
     "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
     "cvssVersion": "3.1",
@@ -18715,7 +18715,7 @@
     "noPrivilegesRequired": true
   },
   "CVE-2018-1000861": {
-    "fetchedAt": "2026-11-22T06:55:24.026208+00:00",
+    "fetchedAt": "2026-12-22T14:09:49.579600+00:00",
     "cvssScore": 9.8,
     "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "cvssVersion": "3.1",
@@ -18729,7 +18729,7 @@
     "noPrivilegesRequired": true
   },
   "CVE-2017-9791": {
-    "fetchedAt": "2026-11-22T06:55:30.269282+00:00",
+    "fetchedAt": "2026-12-22T14:09:55.890849+00:00",
     "cvssScore": 9.8,
     "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "cvssVersion": "3.1",
@@ -18743,7 +18743,7 @@
     "noPrivilegesRequired": true
   },
   "CVE-2017-8464": {
-    "fetchedAt": "2026-11-22T06:55:36.552532+00:00",
+    "fetchedAt": "2026-12-22T14:10:02.311579+00:00",
     "cvssScore": 8.8,
     "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
     "cvssVersion": "3.1",
@@ -18755,7 +18755,7 @@
     "noPrivilegesRequired": true
   },
   "CVE-2017-10271": {
-    "fetchedAt": "2026-11-22T06:55:42.797239+00:00",
+    "fetchedAt": "2026-12-22T14:10:08.688645+00:00",
     "cvssScore": 7.5,
     "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
     "cvssVersion": "3.1",
@@ -18769,7 +18769,7 @@
     "noPrivilegesRequired": true
   },
   "CVE-2017-0263": {
-    "fetchedAt": "2026-11-22T06:55:49.040794+00:00",
+    "fetchedAt": "2026-12-22T14:10:15.013798+00:00",
     "cvssScore": 7.8,
     "cvssVector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
     "cvssVersion": "3.1",
@@ -18783,7 +18783,7 @@
     "noPrivilegesRequired": false
   },
   "CVE-2017-0262": {
-    "fetchedAt": "2026-11-22T06:55:55.313546+00:00",
+    "fetchedAt": "2026-12-22T14:10:21.354628+00:00",
     "cvssScore": 7.8,
     "cvssVector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
     "cvssVersion": "3.1",
@@ -18795,7 +18795,7 @@
     "noPrivilegesRequired": true
   },
   "CVE-2017-0145": {
-    "fetchedAt": "2026-11-22T06:56:01.622812+00:00",
+    "fetchedAt": "2026-12-22T14:10:27.692101+00:00",
     "cvssScore": 8.8,
     "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
     "cvssVersion": "3.1",
@@ -18807,7 +18807,7 @@
     "noPrivilegesRequired": false
   },
   "CVE-2017-0144": {
-    "fetchedAt": "2026-11-22T06:56:07.902246+00:00",
+    "fetchedAt": "2026-12-22T14:10:34.060968+00:00",
     "cvssScore": 8.8,
     "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
     "cvssVersion": "3.1",
@@ -18819,7 +18819,7 @@
     "noPrivilegesRequired": false
   },
   "CVE-2016-3088": {
-    "fetchedAt": "2026-11-22T06:56:14.233364+00:00",
+    "fetchedAt": "2026-12-22T14:10:40.421014+00:00",
     "cvssScore": 9.8,
     "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "cvssVersion": "3.1",
@@ -18833,7 +18833,7 @@
     "noPrivilegesRequired": true
   },
   "CVE-2015-2051": {
-    "fetchedAt": "2026-11-22T06:56:25.583056+00:00",
+    "fetchedAt": "2026-12-22T14:10:46.771796+00:00",
     "cvssScore": 8.8,
     "cvssVector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "cvssVersion": "3.1",
@@ -18847,7 +18847,7 @@
     "noPrivilegesRequired": true
   },
   "CVE-2015-1635": {
-    "fetchedAt": "2026-11-22T06:56:31.824255+00:00",
+    "fetchedAt": "2026-12-22T14:10:53.080624+00:00",
     "cvssScore": 9.8,
     "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "cvssVersion": "3.1",
@@ -18861,7 +18861,7 @@
     "noPrivilegesRequired": true
   },
   "CVE-2015-1130": {
-    "fetchedAt": "2026-11-22T06:56:38.065774+00:00",
+    "fetchedAt": "2026-12-22T14:10:59.409652+00:00",
     "cvssScore": 7.8,
     "cvssVector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
     "cvssVersion": "3.1",
@@ -18875,7 +18875,7 @@
     "noPrivilegesRequired": false
   },
   "CVE-2014-4404": {
-    "fetchedAt": "2026-11-22T06:56:44.332434+00:00",
+    "fetchedAt": "2026-12-22T14:11:05.779829+00:00",
     "cvssScore": 7.8,
     "cvssVector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
     "cvssVersion": "3.1",
@@ -18889,7 +18889,7 @@
     "noPrivilegesRequired": true
   },
   "CVE-2022-21882": {
-    "fetchedAt": "2026-11-22T06:56:50.576716+00:00",
+    "fetchedAt": "2026-12-22T14:11:12.165039+00:00",
     "cvssScore": 7.8,
     "cvssVector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
     "cvssVersion": "3.1",
@@ -18903,7 +18903,7 @@
     "noPrivilegesRequired": false
   },
   "CVE-2022-22587": {
-    "fetchedAt": "2026-11-22T06:56:56.946086+00:00",
+    "fetchedAt": "2026-12-22T14:11:18.551535+00:00",
     "cvssScore": 9.8,
     "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "cvssVersion": "3.1",
@@ -18917,7 +18917,7 @@
     "noPrivilegesRequired": true
   },
   "CVE-2021-20038": {
-    "fetchedAt": "2026-11-22T06:57:03.185443+00:00",
+    "fetchedAt": "2026-12-22T14:11:24.921416+00:00",
     "cvssScore": 9.8,
     "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "cvssVersion": "3.1",
@@ -18932,7 +18932,7 @@
     "noPrivilegesRequired": true
   },
   "CVE-2020-5722": {
-    "fetchedAt": "2026-11-22T06:57:09.433684+00:00",
+    "fetchedAt": "2026-12-22T14:11:31.230612+00:00",
     "cvssScore": 9.8,
     "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "cvssVersion": "3.1",
@@ -18946,7 +18946,7 @@
     "noPrivilegesRequired": true
   },
   "CVE-2020-0787": {
-    "fetchedAt": "2026-11-22T06:57:15.700419+00:00",
+    "fetchedAt": "2026-12-22T14:11:37.603097+00:00",
     "cvssScore": 7.8,
     "cvssVector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
     "cvssVersion": "3.1",
@@ -18960,7 +18960,7 @@
     "noPrivilegesRequired": true
   },
   "CVE-2017-5689": {
-    "fetchedAt": "2026-11-22T06:57:21.976197+00:00",
+    "fetchedAt": "2026-12-22T14:11:43.953650+00:00",
     "cvssScore": 9.8,
     "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "cvssVersion": "3.1",
@@ -18974,7 +18974,7 @@
     "noPrivilegesRequired": true
   },
   "CVE-2014-1776": {
-    "fetchedAt": "2026-11-22T06:57:28.244795+00:00",
+    "fetchedAt": "2026-12-22T14:11:50.410622+00:00",
     "cvssScore": 9.8,
     "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "cvssVersion": "3.1",
@@ -18988,7 +18988,7 @@
     "noPrivilegesRequired": true
   },
   "CVE-2014-6271": {
-    "fetchedAt": "2026-11-22T06:57:34.528973+00:00",
+    "fetchedAt": "2026-12-22T14:11:56.772206+00:00",
     "cvssScore": 9.8,
     "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "cvssVersion": "3.1",
@@ -23837,7 +23837,7 @@
     "noPrivilegesRequired": true
   },
   "CVE-2026-93952": {
-    "fetchedAt": "2026-11-22T06:53:56.399512+00:00",
+    "fetchedAt": "2026-12-22T14:07:47.267579+00:00",
     "cvssScore": 9.5,
     "cvssVector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "cvssVersion": "4.0",
@@ -23851,7 +23851,7 @@
     "noPrivilegesRequired": true
   },
   "CVE-2026-94127": {
-    "fetchedAt": "2026-11-22T06:54:02.672094+00:00",
+    "fetchedAt": "2026-12-22T14:07:53.673448+00:00",
     "cvssScore": 9.3,
     "cvssVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "cvssVersion": "4.0",
@@ -23865,7 +23865,7 @@
     "noPrivilegesRequired": true
   },
   "CVE-2026-93616": {
-    "fetchedAt": "2026-11-22T06:54:08.914874+00:00",
+    "fetchedAt": "2026-12-22T14:08:00.030285+00:00",
     "cvssScore": 9.8,
     "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "cvssVersion": "3.1",
@@ -23879,7 +23879,7 @@
     "noPrivilegesRequired": true
   },
   "CVE-2026-85102": {
-    "fetchedAt": "2026-11-22T06:54:15.162953+00:00",
+    "fetchedAt": "2026-12-22T14:08:06.410333+00:00",
     "cvssScore": 9.8,
     "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "cvssVersion": "3.1",
