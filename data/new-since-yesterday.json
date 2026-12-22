@@ -1,6 +1,49 @@
 {
-  "generatedAt": "2026-12-22T14:12:05.348443+00:00",
+  "generatedAt": "2026-12-22T23:15:44.840020+00:00",
   "since": "2026-12-21",
-  "count": 0,
-  "vulnerabilities": []
+  "count": 2,
+  "vulnerabilities": [
+    {
+      "cveID": "CVE-2026-138442",
+      "vendorProject": "ServiceNow",
+      "product": "ServiceNow AI Platform",
+      "technology": "Other",
+      "vulnerabilityName": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "dateAdded": "2026-12-22",
+      "dueDate": "2026-12-25",
+      "threatSignal": 68,
+      "movement24h": 0,
+      "movement7d": 0,
+      "cvssScore": 9.3,
+      "epss": 0.01582,
+      "epssPercentile": 0.7693,
+      "knownRansomwareCampaignUse": "Unknown",
+      "networkExploitable": true,
+      "publicExploit": false,
+      "noPrivilegesRequired": true,
+      "shortDescription": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (\u201cunsafe reflection\u201d) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
+      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-138442"
+    },
+    {
+      "cveID": "CVE-2026-145459",
+      "vendorProject": "Apple",
+      "product": "iOS and iPadOS",
+      "technology": "Operating Systems",
+      "vulnerabilityName": "Apple iOS and iPadOS SQL Injection Vulnerability",
+      "dateAdded": "2026-12-22",
+      "dueDate": "2026-12-25",
+      "threatSignal": 63,
+      "movement24h": 0,
+      "movement7d": 0,
+      "cvssScore": 7.0,
+      "epss": 0.00355,
+      "epssPercentile": 0.30893,
+      "knownRansomwareCampaignUse": "Unknown",
+      "networkExploitable": false,
+      "publicExploit": false,
+      "noPrivilegesRequired": true,
+      "shortDescription": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-145459"
+    }
+  ]
 }

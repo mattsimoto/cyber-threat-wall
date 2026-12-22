@@ -1,13 +1,17 @@
 {
-  "generatedAt": "2026-12-22T14:12:05.348443+00:00",
+  "generatedAt": "2026-12-22T23:15:44.840020+00:00",
   "periodStart": "2026-12-16",
   "periodEnd": "2026-12-22",
-  "newKEVs": 37,
+  "newKEVs": 39,
   "ransomwareLinkedNewKEVs": 0,
   "topVendors": [
     {
       "vendor": "Mitel",
       "count": 8
+    },
+    {
+      "vendor": "Apple",
+      "count": 3
     },
     {
       "vendor": "Liferay",
@@ -19,10 +23,6 @@
     },
     {
       "vendor": "Veeam",
-      "count": 2
-    },
-    {
-      "vendor": "Apple",
       "count": 2
     },
     {
@@ -49,7 +49,7 @@
   "topTechnologies": [
     {
       "technology": "Other",
-      "count": 19
+      "count": 20
     },
     {
       "technology": "Enterprise Software",
@@ -68,15 +68,15 @@
       "count": 3
     },
     {
+      "technology": "Operating Systems",
+      "count": 2
+    },
+    {
       "technology": "Storage / Backup",
       "count": 2
     },
     {
       "technology": "Cloud / Virtualization",
-      "count": 1
-    },
-    {
-      "technology": "Operating Systems",
       "count": 1
     },
     {
@@ -94,11 +94,11 @@
       "dateAdded": "2026-11-24",
       "dueDate": "2026-11-27",
       "threatSignal": 62,
-      "movement24h": 1,
-      "movement7d": 506,
+      "movement24h": -1,
+      "movement7d": 504,
       "cvssScore": null,
       "epss": 0.77298,
-      "epssPercentile": 0.99571,
+      "epssPercentile": 0.99572,
       "knownRansomwareCampaignUse": "Unknown",
       "networkExploitable": false,
       "publicExploit": false,
@@ -119,7 +119,7 @@
       "movement7d": 495,
       "cvssScore": 9.1,
       "epss": 0.685,
-      "epssPercentile": 0.99361,
+      "epssPercentile": 0.99362,
       "knownRansomwareCampaignUse": "Unknown",
       "networkExploitable": true,
       "publicExploit": false,
@@ -136,11 +136,11 @@
       "dateAdded": "2023-06-23",
       "dueDate": "2023-07-14",
       "threatSignal": 61,
-      "movement24h": 0,
-      "movement7d": 420,
+      "movement24h": -3,
+      "movement7d": 417,
       "cvssScore": 3.9,
       "epss": 0.16345,
-      "epssPercentile": 0.97126,
+      "epssPercentile": 0.97129,
       "knownRansomwareCampaignUse": "Known",
       "networkExploitable": false,
       "publicExploit": false,
@@ -157,8 +157,8 @@
       "dateAdded": "2026-12-11",
       "dueDate": "2026-12-14",
       "threatSignal": 77,
-      "movement24h": 0,
-      "movement7d": 399,
+      "movement24h": -1,
+      "movement7d": 398,
       "cvssScore": 9.1,
       "epss": 0.59478,
       "epssPercentile": 0.99164,
@@ -191,6 +191,27 @@
       "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2025-54309"
     },
     {
+      "cveID": "CVE-2026-120705",
+      "vendorProject": "OSGeo",
+      "product": "GeoServer",
+      "technology": "Enterprise Software",
+      "vulnerabilityName": "OSGeo GeoServer XML Injection Vulnerability",
+      "dateAdded": "2026-11-27",
+      "dueDate": "2026-11-30",
+      "threatSignal": 61,
+      "movement24h": 390,
+      "movement7d": 352,
+      "cvssScore": null,
+      "epss": 0.71814,
+      "epssPercentile": 0.99447,
+      "knownRansomwareCampaignUse": "Unknown",
+      "networkExploitable": false,
+      "publicExploit": false,
+      "noPrivilegesRequired": false,
+      "shortDescription": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored query. This vulnerability can be chained with CVE-2026-129244, CVE-2026-129243, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
+      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-120705"
+    },
+    {
       "cveID": "CVE-2017-16651",
       "vendorProject": "Roundcube",
       "product": "Roundcube Webmail",
@@ -199,8 +220,8 @@
       "dateAdded": "2021-11-03",
       "dueDate": "2022-05-03",
       "threatSignal": 72,
-      "movement24h": 1,
-      "movement7d": 342,
+      "movement24h": 2,
+      "movement7d": 343,
       "cvssScore": 7.8,
       "epss": 0.79515,
       "epssPercentile": 0.99617,
@@ -233,6 +254,27 @@
       "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-105519"
     },
     {
+      "cveID": "CVE-2019-1003029",
+      "vendorProject": "Jenkins",
+      "product": "Script Security Plugin",
+      "technology": "Security Tools",
+      "vulnerabilityName": "Jenkins Script Security Plugin Sandbox Bypass Vulnerability",
+      "dateAdded": "2022-04-25",
+      "dueDate": "2022-05-16",
+      "threatSignal": 79,
+      "movement24h": 233,
+      "movement7d": 217,
+      "cvssScore": 9.9,
+      "epss": 0.96727,
+      "epssPercentile": 0.99885,
+      "knownRansomwareCampaignUse": "Unknown",
+      "networkExploitable": true,
+      "publicExploit": false,
+      "noPrivilegesRequired": false,
+      "shortDescription": "Jenkins Script Security Plugin contains a protection mechanism failure, allowing an attacker to bypass the sandbox.",
+      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2019-1003029"
+    },
+    {
       "cveID": "CVE-2020-3580",
       "vendorProject": "Cisco",
       "product": "Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD)",
@@ -241,8 +283,8 @@
       "dateAdded": "2021-11-03",
       "dueDate": "2022-05-03",
       "threatSignal": 79,
-      "movement24h": 0,
-      "movement7d": 215,
+      "movement24h": -1,
+      "movement7d": 214,
       "cvssScore": 6.1,
       "epss": 0.85575,
       "epssPercentile": 0.99729,
@@ -252,48 +294,6 @@
       "noPrivilegesRequired": true,
       "shortDescription": "Cisco Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD) contain an insufficient input validation vulnerability for user-supplied input by the web services interface.  Successful exploitation could allow an attacker to perform cross-site scripting (XSS) in the context of the interface or access sensitive browser-based information.",
       "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2020-3580"
-    },
-    {
-      "cveID": "CVE-2026-94127",
-      "vendorProject": "F5",
-      "product": "BIG-IP APM",
-      "technology": "Other",
-      "vulnerabilityName": "F5 BIG-IP APM Heap-based Buffer Overflow Vulnerability",
-      "dateAdded": "2026-09-22",
-      "dueDate": "2026-09-25",
-      "threatSignal": 74,
-      "movement24h": -111,
-      "movement7d": 188,
-      "cvssScore": 9.3,
-      "epss": 0.66638,
-      "epssPercentile": 0.99319,
-      "knownRansomwareCampaignUse": "Unknown",
-      "networkExploitable": true,
-      "publicExploit": false,
-      "noPrivilegesRequired": true,
-      "shortDescription": "F5 BIG-IP APM contains a heap-based buffer overflow vulnerability when access policy and an OAuth profile are configured on a virtual server. This vulnerability could allow an unauthenticated attacker to perform remote code execution.",
-      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-94127"
-    },
-    {
-      "cveID": "CVE-2020-15999",
-      "vendorProject": "Google",
-      "product": "Chrome FreeType",
-      "technology": "Browsers",
-      "vulnerabilityName": "Google Chrome FreeType Heap Buffer Overflow Vulnerability",
-      "dateAdded": "2021-11-03",
-      "dueDate": "2021-11-17",
-      "threatSignal": 72,
-      "movement24h": 1,
-      "movement7d": 151,
-      "cvssScore": 9.6,
-      "epss": 0.63894,
-      "epssPercentile": 0.99257,
-      "knownRansomwareCampaignUse": "Unknown",
-      "networkExploitable": true,
-      "publicExploit": true,
-      "noPrivilegesRequired": true,
-      "shortDescription": "Google Chrome uses FreeType, an open-source software library to render fonts, which contains a heap buffer overflow vulnerability in the function Load_SBit_Png when processing PNG images embedded into fonts. This vulnerability is part of an exploit chain with CVE-2020-17087 on Windows and CVE-2020-16010 on Android.",
-      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2020-15999"
     }
   ],
   "highestSignals": [
@@ -352,7 +352,7 @@
       "movement7d": 0,
       "cvssScore": 9.8,
       "epss": 0.86046,
-      "epssPercentile": 0.99735,
+      "epssPercentile": 0.99736,
       "knownRansomwareCampaignUse": "Unknown",
       "networkExploitable": true,
       "publicExploit": false,
@@ -373,7 +373,7 @@
       "movement7d": 0,
       "cvssScore": 9.8,
       "epss": 0.75921,
-      "epssPercentile": 0.99542,
+      "epssPercentile": 0.99543,
       "knownRansomwareCampaignUse": "Unknown",
       "networkExploitable": true,
       "publicExploit": false,
@@ -394,7 +394,7 @@
       "movement7d": 0,
       "cvssScore": 7.5,
       "epss": 0.80786,
-      "epssPercentile": 0.9964,
+      "epssPercentile": 0.99641,
       "knownRansomwareCampaignUse": "Unknown",
       "networkExploitable": true,
       "publicExploit": false,
@@ -415,7 +415,7 @@
       "movement7d": 0,
       "cvssScore": 6.1,
       "epss": 0.9881,
-      "epssPercentile": 0.99927,
+      "epssPercentile": 0.99928,
       "knownRansomwareCampaignUse": "Unknown",
       "networkExploitable": true,
       "publicExploit": true,
@@ -432,11 +432,11 @@
       "dateAdded": "2026-12-15",
       "dueDate": "2026-12-18",
       "threatSignal": 77,
-      "movement24h": 0,
+      "movement24h": -1,
       "movement7d": 0,
       "cvssScore": 9.8,
       "epss": 0.34091,
-      "epssPercentile": 0.98477,
+      "epssPercentile": 0.98479,
       "knownRansomwareCampaignUse": "Unknown",
       "networkExploitable": true,
       "publicExploit": false,
@@ -453,11 +453,11 @@
       "dateAdded": "2026-12-16",
       "dueDate": "2026-12-19",
       "threatSignal": 72,
-      "movement24h": 1,
+      "movement24h": 2,
       "movement7d": 0,
       "cvssScore": 10.0,
       "epss": 0.09849,
-      "epssPercentile": 0.9579,
+      "epssPercentile": 0.95796,
       "knownRansomwareCampaignUse": "Unknown",
       "networkExploitable": true,
       "publicExploit": false,
@@ -474,11 +474,11 @@
       "dateAdded": "2026-12-16",
       "dueDate": "2026-12-19",
       "threatSignal": 71,
-      "movement24h": 1,
+      "movement24h": 2,
       "movement7d": 0,
       "cvssScore": 9.8,
       "epss": 0.04449,
-      "epssPercentile": 0.91883,
+      "epssPercentile": 0.91894,
       "knownRansomwareCampaignUse": "Unknown",
       "networkExploitable": true,
       "publicExploit": false,
@@ -498,8 +498,8 @@
       "movement24h": 41,
       "movement7d": 0,
       "cvssScore": 9.9,
-      "epss": 0.02095,
-      "epssPercentile": 0.82689,
+      "epss": 0.02451,
+      "epssPercentile": 0.85276,
       "knownRansomwareCampaignUse": "Unknown",
       "networkExploitable": true,
       "publicExploit": false,
@@ -509,10 +509,10 @@
     }
   ],
   "observations": [
-    "CISA added 37 actively exploited vulnerabilities during the last 7 days.",
-    "Other is the most represented technology category among this week's new KEVs (19).",
+    "CISA added 39 actively exploited vulnerabilities during the last 7 days.",
+    "Other is the most represented technology category among this week's new KEVs (20).",
     "Mitel has the most new KEV entries this week (8).",
-    "CVE-2026-132165 is the largest 7-day rank riser, up 506 positions."
+    "CVE-2026-132165 is the largest 7-day rank riser, up 504 positions."
   ],
-  "executiveSummary": "CISA added 37 actively exploited vulnerabilities during the last 7 days. Other is the most represented technology category among this week's new KEVs (19). Mitel has the most new KEV entries this week (8). CVE-2026-132165 is the largest 7-day rank riser, up 506 positions."
+  "executiveSummary": "CISA added 39 actively exploited vulnerabilities during the last 7 days. Other is the most represented technology category among this week's new KEVs (20). Mitel has the most new KEV entries this week (8). CVE-2026-132165 is the largest 7-day rank riser, up 504 positions."
 }
