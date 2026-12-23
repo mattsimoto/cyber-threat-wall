@@ -19520,7 +19520,7 @@
     "noPrivilegesRequired": true
   },
   "CVE-2019-7238": {
-    "fetchedAt": "2026-11-22T19:47:11.681786+00:00",
+    "fetchedAt": "2026-12-23T06:05:21.528296+00:00",
     "cvssScore": 9.8,
     "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "cvssVersion": "3.1",
@@ -19532,7 +19532,7 @@
     "noPrivilegesRequired": true
   },
   "CVE-2019-0193": {
-    "fetchedAt": "2026-11-22T19:47:18.077815+00:00",
+    "fetchedAt": "2026-12-23T06:05:27.979761+00:00",
     "cvssScore": 7.2,
     "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
     "cvssVersion": "3.1",
@@ -19546,7 +19546,7 @@
     "noPrivilegesRequired": false
   },
   "CVE-2021-44168": {
-    "fetchedAt": "2026-11-22T19:47:24.421008+00:00",
+    "fetchedAt": "2026-12-23T06:05:36.849819+00:00",
     "cvssScore": 7.8,
     "cvssVector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
     "cvssVersion": "3.1",
@@ -19560,7 +19560,7 @@
     "noPrivilegesRequired": false
   },
   "CVE-2017-17562": {
-    "fetchedAt": "2026-11-22T19:47:30.766730+00:00",
+    "fetchedAt": "2026-12-23T06:05:43.165643+00:00",
     "cvssScore": 8.1,
     "cvssVector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "cvssVersion": "3.1",
@@ -19572,7 +19572,7 @@
     "noPrivilegesRequired": true
   },
   "CVE-2017-12149": {
-    "fetchedAt": "2026-11-22T19:47:37.121385+00:00",
+    "fetchedAt": "2026-12-23T06:05:49.544687+00:00",
     "cvssScore": 9.8,
     "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "cvssVersion": "3.1",
@@ -19586,7 +19586,7 @@
     "noPrivilegesRequired": true
   },
   "CVE-2010-1871": {
-    "fetchedAt": "2026-11-22T19:47:43.477449+00:00",
+    "fetchedAt": "2026-12-23T06:05:55.858046+00:00",
     "cvssScore": 8.8,
     "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
     "cvssVersion": "3.1",
@@ -19600,7 +19600,7 @@
     "noPrivilegesRequired": true
   },
   "CVE-2020-17463": {
-    "fetchedAt": "2026-11-22T19:47:50.045827+00:00",
+    "fetchedAt": "2026-12-23T06:06:06.329087+00:00",
     "cvssScore": 9.8,
     "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "cvssVersion": "3.1",
