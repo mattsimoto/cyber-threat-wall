@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-23T13:57:51.413380+00:00",
+  "generatedAt": "2026-12-23T23:00:51.957974+00:00",
   "periodStart": "2026-12-17",
   "periodEnd": "2026-12-23",
-  "newKEVs": 37,
+  "newKEVs": 41,
   "ransomwareLinkedNewKEVs": 0,
   "topVendors": [
     {
@@ -18,11 +18,19 @@
       "count": 3
     },
     {
+      "vendor": "Six Apart",
+      "count": 2
+    },
+    {
       "vendor": "Apache",
       "count": 2
     },
     {
       "vendor": "Veeam",
+      "count": 2
+    },
+    {
+      "vendor": "Quantum",
       "count": 2
     },
     {
@@ -36,20 +44,20 @@
     {
       "vendor": "Vercel",
       "count": 1
-    },
-    {
-      "vendor": "Fortinet",
-      "count": 1
-    },
-    {
-      "vendor": "Grafana",
-      "count": 1
     }
   ],
   "topTechnologies": [
     {
       "technology": "Other",
-      "count": 20
+      "count": 22
+    },
+    {
+      "technology": "Identity / Access",
+      "count": 4
+    },
+    {
+      "technology": "Enterprise Software",
+      "count": 4
     },
     {
       "technology": "Network Edge / VPN",
@@ -57,14 +65,6 @@
     },
     {
       "technology": "Web Applications / CMS",
-      "count": 3
-    },
-    {
-      "technology": "Identity / Access",
-      "count": 3
-    },
-    {
-      "technology": "Enterprise Software",
       "count": 3
     },
     {
@@ -94,7 +94,7 @@
       "movement7d": 790,
       "cvssScore": 9.8,
       "epss": 0.75921,
-      "epssPercentile": 0.99543,
+      "epssPercentile": 0.99544,
       "knownRansomwareCampaignUse": "Unknown",
       "networkExploitable": true,
       "publicExploit": false,
@@ -111,11 +111,11 @@
       "dateAdded": "2026-11-24",
       "dueDate": "2026-11-27",
       "threatSignal": 62,
-      "movement24h": 0,
-      "movement7d": 527,
+      "movement24h": -4,
+      "movement7d": 523,
       "cvssScore": null,
       "epss": 0.77298,
-      "epssPercentile": 0.99572,
+      "epssPercentile": 0.99573,
       "knownRansomwareCampaignUse": "Unknown",
       "networkExploitable": false,
       "publicExploit": false,
@@ -132,11 +132,11 @@
       "dateAdded": "2026-11-27",
       "dueDate": "2026-11-30",
       "threatSignal": 61,
-      "movement24h": -1,
-      "movement7d": 378,
+      "movement24h": -5,
+      "movement7d": 374,
       "cvssScore": null,
       "epss": 0.71814,
-      "epssPercentile": 0.99447,
+      "epssPercentile": 0.99449,
       "knownRansomwareCampaignUse": "Unknown",
       "networkExploitable": false,
       "publicExploit": false,
@@ -153,11 +153,11 @@
       "dateAdded": "2021-11-03",
       "dueDate": "2022-05-03",
       "threatSignal": 72,
-      "movement24h": 0,
-      "movement7d": 367,
+      "movement24h": -1,
+      "movement7d": 366,
       "cvssScore": 7.8,
       "epss": 0.79515,
-      "epssPercentile": 0.99617,
+      "epssPercentile": 0.99619,
       "knownRansomwareCampaignUse": "Unknown",
       "networkExploitable": false,
       "publicExploit": true,
@@ -174,11 +174,11 @@
       "dateAdded": "2026-12-16",
       "dueDate": "2026-12-30",
       "threatSignal": 67,
-      "movement24h": 118,
-      "movement7d": 355,
+      "movement24h": 116,
+      "movement7d": 353,
       "cvssScore": 6.5,
       "epss": 0.25785,
-      "epssPercentile": 0.9807,
+      "epssPercentile": 0.98075,
       "knownRansomwareCampaignUse": "Unknown",
       "networkExploitable": true,
       "publicExploit": false,
@@ -195,11 +195,11 @@
       "dateAdded": "2026-12-16",
       "dueDate": "2026-12-19",
       "threatSignal": 67,
-      "movement24h": -2,
-      "movement7d": 289,
+      "movement24h": -4,
+      "movement7d": 287,
       "cvssScore": 5.3,
       "epss": 0.27812,
-      "epssPercentile": 0.98185,
+      "epssPercentile": 0.9819,
       "knownRansomwareCampaignUse": "Unknown",
       "networkExploitable": true,
       "publicExploit": false,
@@ -229,27 +229,6 @@
       "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2025-4123"
     },
     {
-      "cveID": "CVE-2024-37152",
-      "vendorProject": "Argo Project",
-      "product": "Argo CD",
-      "technology": "Identity / Access",
-      "vulnerabilityName": "Argo Project Argo CD Improper Authentication Vulnerability",
-      "dateAdded": "2026-12-16",
-      "dueDate": "2026-12-19",
-      "threatSignal": 69,
-      "movement24h": 0,
-      "movement7d": 234,
-      "cvssScore": 7.5,
-      "epss": 0.20011,
-      "epssPercentile": 0.97574,
-      "knownRansomwareCampaignUse": "Unknown",
-      "networkExploitable": true,
-      "publicExploit": false,
-      "noPrivilegesRequired": true,
-      "shortDescription": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting.",
-      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2024-37152"
-    },
-    {
       "cveID": "CVE-2019-1003029",
       "vendorProject": "Jenkins",
       "product": "Script Security Plugin",
@@ -271,6 +250,27 @@
       "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2019-1003029"
     },
     {
+      "cveID": "CVE-2024-37152",
+      "vendorProject": "Argo Project",
+      "product": "Argo CD",
+      "technology": "Identity / Access",
+      "vulnerabilityName": "Argo Project Argo CD Improper Authentication Vulnerability",
+      "dateAdded": "2026-12-16",
+      "dueDate": "2026-12-19",
+      "threatSignal": 69,
+      "movement24h": -1,
+      "movement7d": 233,
+      "cvssScore": 7.5,
+      "epss": 0.20011,
+      "epssPercentile": 0.97581,
+      "knownRansomwareCampaignUse": "Unknown",
+      "networkExploitable": true,
+      "publicExploit": false,
+      "noPrivilegesRequired": true,
+      "shortDescription": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting.",
+      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2024-37152"
+    },
+    {
       "cveID": "CVE-2026-94127",
       "vendorProject": "F5",
       "product": "BIG-IP APM",
@@ -283,7 +283,7 @@
       "movement7d": 207,
       "cvssScore": 9.3,
       "epss": 0.66638,
-      "epssPercentile": 0.99319,
+      "epssPercentile": 0.99322,
       "knownRansomwareCampaignUse": "Unknown",
       "networkExploitable": true,
       "publicExploit": false,
@@ -348,7 +348,7 @@
       "movement7d": 790,
       "cvssScore": 9.8,
       "epss": 0.75921,
-      "epssPercentile": 0.99543,
+      "epssPercentile": 0.99544,
       "knownRansomwareCampaignUse": "Unknown",
       "networkExploitable": true,
       "publicExploit": false,
@@ -399,6 +399,27 @@
       "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-145705"
     },
     {
+      "cveID": "CVE-2026-125615",
+      "vendorProject": "Six Apart",
+      "product": "Movable Type",
+      "technology": "Other",
+      "vulnerabilityName": "Six Apart Movable Type OS Command Injection Vulnerability",
+      "dateAdded": "2026-12-23",
+      "dueDate": "2026-12-26",
+      "threatSignal": 73,
+      "movement24h": 0,
+      "movement7d": 0,
+      "cvssScore": 9.3,
+      "epss": 0.26413,
+      "epssPercentile": 0.98109,
+      "knownRansomwareCampaignUse": "Unknown",
+      "networkExploitable": true,
+      "publicExploit": false,
+      "noPrivilegesRequired": true,
+      "shortDescription": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-125615"
+    },
+    {
       "cveID": "CVE-2026-131524",
       "vendorProject": "Cisco",
       "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
@@ -407,11 +428,11 @@
       "dateAdded": "2026-12-16",
       "dueDate": "2026-12-19",
       "threatSignal": 72,
-      "movement24h": 0,
-      "movement7d": 146,
+      "movement24h": -1,
+      "movement7d": 145,
       "cvssScore": 10.0,
       "epss": 0.09849,
-      "epssPercentile": 0.95796,
+      "epssPercentile": 0.95806,
       "knownRansomwareCampaignUse": "Unknown",
       "networkExploitable": true,
       "publicExploit": false,
@@ -428,11 +449,11 @@
       "dateAdded": "2026-12-16",
       "dueDate": "2026-12-19",
       "threatSignal": 71,
-      "movement24h": 0,
-      "movement7d": 86,
+      "movement24h": -1,
+      "movement7d": 85,
       "cvssScore": 9.8,
       "epss": 0.04449,
-      "epssPercentile": 0.91894,
+      "epssPercentile": 0.91917,
       "knownRansomwareCampaignUse": "Unknown",
       "networkExploitable": true,
       "publicExploit": false,
@@ -449,11 +470,11 @@
       "dateAdded": "2026-12-18",
       "dueDate": "2026-12-21",
       "threatSignal": 70,
-      "movement24h": 0,
+      "movement24h": -1,
       "movement7d": 0,
       "cvssScore": 9.9,
       "epss": 0.02451,
-      "epssPercentile": 0.85276,
+      "epssPercentile": 0.85316,
       "knownRansomwareCampaignUse": "Unknown",
       "networkExploitable": true,
       "publicExploit": false,
@@ -470,45 +491,24 @@
       "dateAdded": "2026-12-17",
       "dueDate": "2026-12-20",
       "threatSignal": 70,
-      "movement24h": 0,
+      "movement24h": -1,
       "movement7d": 0,
       "cvssScore": 9.5,
       "epss": 0.02874,
-      "epssPercentile": 0.87582,
+      "epssPercentile": 0.87618,
       "knownRansomwareCampaignUse": "Unknown",
       "networkExploitable": true,
       "publicExploit": false,
       "noPrivilegesRequired": true,
       "shortDescription": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
       "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-133146"
-    },
-    {
-      "cveID": "CVE-2026-120017",
-      "vendorProject": "SAP",
-      "product": "NetWeaver AS ABAP and ABAP Platform",
-      "technology": "Enterprise Software",
-      "vulnerabilityName": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
-      "dateAdded": "2026-12-16",
-      "dueDate": "2026-12-19",
-      "threatSignal": 70,
-      "movement24h": 0,
-      "movement7d": 33,
-      "cvssScore": 10.0,
-      "epss": 0.01303,
-      "epssPercentile": 0.72106,
-      "knownRansomwareCampaignUse": "Unknown",
-      "networkExploitable": true,
-      "publicExploit": false,
-      "noPrivilegesRequired": true,
-      "shortDescription": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems.",
-      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-120017"
     }
   ],
   "observations": [
-    "CISA added 37 actively exploited vulnerabilities during the last 7 days.",
-    "Other is the most represented technology category among this week's new KEVs (20).",
+    "CISA added 41 actively exploited vulnerabilities during the last 7 days.",
+    "Other is the most represented technology category among this week's new KEVs (22).",
     "Mitel has the most new KEV entries this week (8).",
     "CVE-2026-142383 is the largest 7-day rank riser, up 790 positions."
   ],
-  "executiveSummary": "CISA added 37 actively exploited vulnerabilities during the last 7 days. Other is the most represented technology category among this week's new KEVs (20). Mitel has the most new KEV entries this week (8). CVE-2026-142383 is the largest 7-day rank riser, up 790 positions."
+  "executiveSummary": "CISA added 41 actively exploited vulnerabilities during the last 7 days. Other is the most represented technology category among this week's new KEVs (22). Mitel has the most new KEV entries this week (8). CVE-2026-142383 is the largest 7-day rank riser, up 790 positions."
 }
