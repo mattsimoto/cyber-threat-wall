@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-24T23:02:45.935965+00:00",
-  "periodStart": "2026-12-18",
-  "periodEnd": "2026-12-24",
-  "newKEVs": 19,
+  "generatedAt": "2026-12-25T06:07:53.553544+00:00",
+  "periodStart": "2026-12-19",
+  "periodEnd": "2026-12-25",
+  "newKEVs": 16,
   "ransomwareLinkedNewKEVs": 0,
   "topVendors": [
     {
@@ -14,31 +14,19 @@
       "count": 2
     },
     {
-      "vendor": "Quantum",
-      "count": 2
-    },
-    {
       "vendor": "Acronis",
       "count": 2
     },
     {
-      "vendor": "Ping Identity",
-      "count": 1
+      "vendor": "Quantum",
+      "count": 2
     },
     {
       "vendor": "ServiceNow",
       "count": 1
     },
     {
-      "vendor": "Barracuda Networks",
-      "count": 1
-    },
-    {
       "vendor": "Apple",
-      "count": 1
-    },
-    {
-      "vendor": "Drupal",
       "count": 1
     }
   ],
@@ -48,15 +36,11 @@
       "count": 11
     },
     {
-      "technology": "Identity / Access",
-      "count": 2
-    },
-    {
       "technology": "Storage / Backup",
       "count": 2
     },
     {
-      "technology": "Network Edge / VPN",
+      "technology": "Identity / Access",
       "count": 1
     },
     {
@@ -65,10 +49,6 @@
     },
     {
       "technology": "Operating Systems",
-      "count": 1
-    },
-    {
-      "technology": "Web Applications / CMS",
       "count": 1
     }
   ],
@@ -81,9 +61,9 @@
       "vulnerabilityName": "Drupal Core Remote Code Execution Vulnerability",
       "dateAdded": "2026-11-24",
       "dueDate": "2026-11-27",
-      "threatSignal": 82,
-      "movement24h": 1099,
-      "movement7d": 1084,
+      "threatSignal": 79,
+      "movement24h": -188,
+      "movement7d": 897,
       "cvssScore": 9.8,
       "epss": 0.77298,
       "epssPercentile": 0.99574,
@@ -95,27 +75,6 @@
       "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-132165"
     },
     {
-      "cveID": "CVE-2026-142383",
-      "vendorProject": "Fortinet",
-      "product": "FortiWeb",
-      "technology": "Other",
-      "vulnerabilityName": "Fortinet FortiWeb Path Traversal Vulnerability",
-      "dateAdded": "2026-12-16",
-      "dueDate": "2026-12-19",
-      "threatSignal": 81,
-      "movement24h": -68,
-      "movement7d": 684,
-      "cvssScore": 9.8,
-      "epss": 0.71915,
-      "epssPercentile": 0.99451,
-      "knownRansomwareCampaignUse": "Unknown",
-      "networkExploitable": true,
-      "publicExploit": false,
-      "noPrivilegesRequired": true,
-      "shortDescription": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
-      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-142383"
-    },
-    {
       "cveID": "CVE-2026-120705",
       "vendorProject": "OSGeo",
       "product": "GeoServer",
@@ -125,7 +84,7 @@
       "dueDate": "2026-11-30",
       "threatSignal": 61,
       "movement24h": 1,
-      "movement7d": 378,
+      "movement7d": 379,
       "cvssScore": null,
       "epss": 0.71814,
       "epssPercentile": 0.9945,
@@ -166,8 +125,8 @@
       "dateAdded": "2022-04-25",
       "dueDate": "2022-05-16",
       "threatSignal": 79,
-      "movement24h": 2,
-      "movement7d": 237,
+      "movement24h": 1,
+      "movement7d": 239,
       "cvssScore": 9.9,
       "epss": 0.96727,
       "epssPercentile": 0.99885,
@@ -179,27 +138,6 @@
       "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2019-1003029"
     },
     {
-      "cveID": "CVE-2026-154269",
-      "vendorProject": "Drupal",
-      "product": "Core",
-      "technology": "Web Applications / CMS",
-      "vulnerabilityName": "Drupal Core Missing Authorization Vulnerability",
-      "dateAdded": "2026-12-17",
-      "dueDate": "2026-12-20",
-      "threatSignal": 63,
-      "movement24h": 101,
-      "movement7d": 151,
-      "cvssScore": 5.3,
-      "epss": 0.11303,
-      "epssPercentile": 0.9621,
-      "knownRansomwareCampaignUse": "Unknown",
-      "networkExploitable": true,
-      "publicExploit": false,
-      "noPrivilegesRequired": true,
-      "shortDescription": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
-      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-154269"
-    },
-    {
       "cveID": "CVE-2024-5274",
       "vendorProject": "Google",
       "product": "Chromium V8",
@@ -208,8 +146,8 @@
       "dateAdded": "2024-05-28",
       "dueDate": "2024-06-18",
       "threatSignal": 63,
-      "movement24h": 0,
-      "movement7d": 88,
+      "movement24h": 2,
+      "movement7d": 89,
       "cvssScore": 9.6,
       "epss": 0.19535,
       "epssPercentile": 0.97526,
@@ -229,8 +167,8 @@
       "dateAdded": "2022-08-25",
       "dueDate": "2022-09-15",
       "threatSignal": 79,
-      "movement24h": 2,
-      "movement7d": 83,
+      "movement24h": 1,
+      "movement7d": 85,
       "cvssScore": 9.8,
       "epss": 0.9251,
       "epssPercentile": 0.9983,
@@ -242,27 +180,6 @@
       "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2022-24706"
     },
     {
-      "cveID": "CVE-2026-151754",
-      "vendorProject": "Barracuda Networks",
-      "product": "Email Security Gateway (ESG)",
-      "technology": "Network Edge / VPN",
-      "vulnerabilityName": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
-      "dateAdded": "2026-12-17",
-      "dueDate": "2026-12-20",
-      "threatSignal": 69,
-      "movement24h": 4,
-      "movement7d": 77,
-      "cvssScore": 9.2,
-      "epss": 0.02784,
-      "epssPercentile": 0.87222,
-      "knownRansomwareCampaignUse": "Unknown",
-      "networkExploitable": true,
-      "publicExploit": false,
-      "noPrivilegesRequired": true,
-      "shortDescription": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
-      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-151754"
-    },
-    {
       "cveID": "CVE-2009-1862",
       "vendorProject": "Adobe",
       "product": "Acrobat and Reader, Flash Player",
@@ -271,8 +188,8 @@
       "dateAdded": "2022-06-08",
       "dueDate": "2022-06-22",
       "threatSignal": 61,
-      "movement24h": 1,
-      "movement7d": 61,
+      "movement24h": 2,
+      "movement7d": 63,
       "cvssScore": 7.8,
       "epss": 0.24042,
       "epssPercentile": 0.97956,
@@ -282,6 +199,69 @@
       "noPrivilegesRequired": true,
       "shortDescription": "Adobe Acrobat and Reader and Adobe Flash Player allows remote attackers to execute code or cause denial-of-service (DoS).",
       "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2009-1862"
+    },
+    {
+      "cveID": "CVE-2018-14847",
+      "vendorProject": "MikroTik",
+      "product": "RouterOS",
+      "technology": "Network Edge / VPN",
+      "vulnerabilityName": "MikroTik Router OS Directory Traversal Vulnerability",
+      "dateAdded": "2021-12-01",
+      "dueDate": "2022-06-01",
+      "threatSignal": 78,
+      "movement24h": 1,
+      "movement7d": 61,
+      "cvssScore": 9.1,
+      "epss": 0.97867,
+      "epssPercentile": 0.99908,
+      "knownRansomwareCampaignUse": "Unknown",
+      "networkExploitable": true,
+      "publicExploit": true,
+      "noPrivilegesRequired": true,
+      "shortDescription": "MikroTik RouterOS through 6.42 allows unauthenticated remote attackers to read arbitrary files and remote authenticated attackers to write arbitrary files due to a directory traversal vulnerability in the WinBox interface.",
+      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2018-14847"
+    },
+    {
+      "cveID": "CVE-2025-9242",
+      "vendorProject": "WatchGuard",
+      "product": "Firebox",
+      "technology": "Other",
+      "vulnerabilityName": "WatchGuard Firebox Out-of-Bounds Write Vulnerability",
+      "dateAdded": "2025-11-12",
+      "dueDate": "2025-12-03",
+      "threatSignal": 78,
+      "movement24h": 1,
+      "movement7d": 60,
+      "cvssScore": 9.3,
+      "epss": 0.93537,
+      "epssPercentile": 0.99842,
+      "knownRansomwareCampaignUse": "Unknown",
+      "networkExploitable": true,
+      "publicExploit": true,
+      "noPrivilegesRequired": true,
+      "shortDescription": "WatchGuard Firebox contains an out-of-bounds write vulnerability in the OS iked process that may allow a remote unauthenticated attacker to execute arbitrary code.",
+      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2025-9242"
+    },
+    {
+      "cveID": "CVE-2025-58034",
+      "vendorProject": "Fortinet",
+      "product": "FortiWeb",
+      "technology": "Other",
+      "vulnerabilityName": "Fortinet FortiWeb OS Command Injection Vulnerability",
+      "dateAdded": "2025-11-18",
+      "dueDate": "2025-11-25",
+      "threatSignal": 67,
+      "movement24h": 0,
+      "movement7d": 59,
+      "cvssScore": 7.2,
+      "epss": 0.62755,
+      "epssPercentile": 0.99235,
+      "knownRansomwareCampaignUse": "Unknown",
+      "networkExploitable": true,
+      "publicExploit": false,
+      "noPrivilegesRequired": false,
+      "shortDescription": "Fortinet FortiWeb contains an OS command Injection vulnerability that may allow an authenticated attacker to execute unauthorized code on the underlying system via crafted HTTP requests or CLI commands.",
+      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2025-58034"
     }
   ],
   "highestSignals": [
@@ -294,7 +274,7 @@
       "dateAdded": "2026-12-23",
       "dueDate": "2026-12-26",
       "threatSignal": 83,
-      "movement24h": 571,
+      "movement24h": 0,
       "movement7d": 0,
       "cvssScore": 9.3,
       "epss": 0.74634,
@@ -315,7 +295,7 @@
       "dateAdded": "2026-12-18",
       "dueDate": "2026-12-21",
       "threatSignal": 70,
-      "movement24h": 1,
+      "movement24h": 0,
       "movement7d": 0,
       "cvssScore": 9.9,
       "epss": 0.02451,
@@ -328,27 +308,6 @@
       "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-146868"
     },
     {
-      "cveID": "CVE-2026-133146",
-      "vendorProject": "Ping Identity",
-      "product": "PingAM",
-      "technology": "Identity / Access",
-      "vulnerabilityName": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-      "dateAdded": "2026-12-17",
-      "dueDate": "2026-12-20",
-      "threatSignal": 70,
-      "movement24h": 1,
-      "movement7d": 0,
-      "cvssScore": 9.5,
-      "epss": 0.02874,
-      "epssPercentile": 0.87632,
-      "knownRansomwareCampaignUse": "Unknown",
-      "networkExploitable": true,
-      "publicExploit": false,
-      "noPrivilegesRequired": true,
-      "shortDescription": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
-      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-133146"
-    },
-    {
       "cveID": "CVE-2026-138442",
       "vendorProject": "ServiceNow",
       "product": "ServiceNow AI Platform",
@@ -357,7 +316,7 @@
       "dateAdded": "2026-12-22",
       "dueDate": "2026-12-25",
       "threatSignal": 69,
-      "movement24h": 4,
+      "movement24h": 1,
       "movement7d": 0,
       "cvssScore": 9.3,
       "epss": 0.02836,
@@ -378,7 +337,7 @@
       "dateAdded": "2026-12-18",
       "dueDate": "2026-12-21",
       "threatSignal": 69,
-      "movement24h": 4,
+      "movement24h": 1,
       "movement7d": 0,
       "cvssScore": 9.0,
       "epss": 0.03843,
@@ -399,7 +358,7 @@
       "dateAdded": "2026-12-18",
       "dueDate": "2026-12-21",
       "threatSignal": 69,
-      "movement24h": 4,
+      "movement24h": 1,
       "movement7d": 0,
       "cvssScore": 8.8,
       "epss": 0.03128,
@@ -412,25 +371,25 @@
       "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-155112"
     },
     {
-      "cveID": "CVE-2026-151754",
-      "vendorProject": "Barracuda Networks",
-      "product": "Email Security Gateway (ESG)",
-      "technology": "Network Edge / VPN",
-      "vulnerabilityName": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
-      "dateAdded": "2026-12-17",
-      "dueDate": "2026-12-20",
-      "threatSignal": 69,
-      "movement24h": 4,
-      "movement7d": 77,
-      "cvssScore": 9.2,
-      "epss": 0.02784,
-      "epssPercentile": 0.87222,
+      "cveID": "CVE-2026-152079",
+      "vendorProject": "Acronis",
+      "product": "Acronis Backup",
+      "technology": "Storage / Backup",
+      "vulnerabilityName": "Acronis Backup OS Command Injection Vulnerability",
+      "dateAdded": "2026-12-18",
+      "dueDate": "2027-01-01",
+      "threatSignal": 68,
+      "movement24h": 106,
+      "movement7d": 0,
+      "cvssScore": 8.8,
+      "epss": 0.03462,
+      "epssPercentile": 0.89722,
       "knownRansomwareCampaignUse": "Unknown",
-      "networkExploitable": true,
+      "networkExploitable": false,
       "publicExploit": false,
-      "noPrivilegesRequired": true,
-      "shortDescription": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
-      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-151754"
+      "noPrivilegesRequired": false,
+      "shortDescription": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
+      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-152079"
     },
     {
       "cveID": "CVE-2026-156441",
@@ -441,7 +400,7 @@
       "dateAdded": "2026-12-23",
       "dueDate": "2026-12-26",
       "threatSignal": 67,
-      "movement24h": 6,
+      "movement24h": 1,
       "movement7d": 0,
       "cvssScore": 9.1,
       "epss": 0.01404,
@@ -454,6 +413,27 @@
       "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-156441"
     },
     {
+      "cveID": "CVE-2026-152070",
+      "vendorProject": "Acronis",
+      "product": "Acronis Backup",
+      "technology": "Storage / Backup",
+      "vulnerabilityName": "Acronis Backup Improper Authorization Vulnerability",
+      "dateAdded": "2026-12-18",
+      "dueDate": "2027-01-01",
+      "threatSignal": 67,
+      "movement24h": 120,
+      "movement7d": 0,
+      "cvssScore": 8.8,
+      "epss": 0.01,
+      "epssPercentile": 0.64747,
+      "knownRansomwareCampaignUse": "Unknown",
+      "networkExploitable": false,
+      "publicExploit": false,
+      "noPrivilegesRequired": false,
+      "shortDescription": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
+      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-152070"
+    },
+    {
       "cveID": "CVE-2026-144980",
       "vendorProject": "Six Apart",
       "product": "Movable Type",
@@ -462,7 +442,7 @@
       "dateAdded": "2026-12-23",
       "dueDate": "2026-12-26",
       "threatSignal": 66,
-      "movement24h": 8,
+      "movement24h": 0,
       "movement7d": 0,
       "cvssScore": 8.7,
       "epss": 0.01172,
@@ -475,32 +455,32 @@
       "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-144980"
     },
     {
-      "cveID": "CVE-2026-152079",
-      "vendorProject": "Acronis",
-      "product": "Acronis Backup",
-      "technology": "Storage / Backup",
-      "vulnerabilityName": "Acronis Backup OS Command Injection Vulnerability",
+      "cveID": "CVE-2026-155117",
+      "vendorProject": "Mitel",
+      "product": "MiCollab",
+      "technology": "Other",
+      "vulnerabilityName": "Mitel MiCollab Untrusted Search Path Vulnerability",
       "dateAdded": "2026-12-18",
-      "dueDate": "2027-01-01",
+      "dueDate": "2026-12-21",
       "threatSignal": 66,
-      "movement24h": 8,
+      "movement24h": 1,
       "movement7d": 0,
-      "cvssScore": 8.8,
-      "epss": 0.03462,
-      "epssPercentile": 0.89722,
+      "cvssScore": 7.8,
+      "epss": 0.0057,
+      "epssPercentile": 0.48759,
       "knownRansomwareCampaignUse": "Unknown",
       "networkExploitable": false,
       "publicExploit": false,
       "noPrivilegesRequired": false,
-      "shortDescription": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
-      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-152079"
+      "shortDescription": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files.",
+      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-155117"
     }
   ],
   "observations": [
-    "CISA added 19 actively exploited vulnerabilities during the last 7 days.",
+    "CISA added 16 actively exploited vulnerabilities during the last 7 days.",
     "Other is the most represented technology category among this week's new KEVs (11).",
     "Mitel has the most new KEV entries this week (8).",
-    "CVE-2026-132165 is the largest 7-day rank riser, up 1084 positions."
+    "CVE-2026-132165 is the largest 7-day rank riser, up 897 positions."
   ],
-  "executiveSummary": "CISA added 19 actively exploited vulnerabilities during the last 7 days. Other is the most represented technology category among this week's new KEVs (11). Mitel has the most new KEV entries this week (8). CVE-2026-132165 is the largest 7-day rank riser, up 1084 positions."
+  "executiveSummary": "CISA added 16 actively exploited vulnerabilities during the last 7 days. Other is the most represented technology category among this week's new KEVs (11). Mitel has the most new KEV entries this week (8). CVE-2026-132165 is the largest 7-day rank riser, up 897 positions."
 }
