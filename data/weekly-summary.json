@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-28T22:31:55.820832+00:00",
-  "periodStart": "2026-12-22",
-  "periodEnd": "2026-12-28",
-  "newKEVs": 6,
+  "generatedAt": "2026-12-29T07:13:37.166345+00:00",
+  "periodStart": "2026-12-23",
+  "periodEnd": "2026-12-29",
+  "newKEVs": 9,
   "ransomwareLinkedNewKEVs": 0,
   "topVendors": [
     {
       "vendor": "Six Apart",
-      "count": 2
+      "count": 3
     },
     {
       "vendor": "Quantum",
@@ -18,17 +18,29 @@
       "count": 1
     },
     {
+      "vendor": "SonicWall",
+      "count": 1
+    },
+    {
       "vendor": "Apple",
+      "count": 1
+    },
+    {
+      "vendor": "Rocket Software",
       "count": 1
     }
   ],
   "topTechnologies": [
     {
       "technology": "Other",
-      "count": 3
+      "count": 4
     },
     {
       "technology": "Identity / Access",
+      "count": 2
+    },
+    {
+      "technology": "Network Edge / VPN",
       "count": 1
     },
     {
@@ -51,7 +63,7 @@
       "dueDate": "2026-11-27",
       "threatSignal": 83,
       "movement24h": 0,
-      "movement7d": 1103,
+      "movement7d": 1104,
       "cvssScore": 9.8,
       "epss": 0.93866,
       "epssPercentile": 0.99846,
@@ -63,27 +75,6 @@
       "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-132165"
     },
     {
-      "cveID": "CVE-2026-120705",
-      "vendorProject": "OSGeo",
-      "product": "GeoServer",
-      "technology": "Enterprise Software",
-      "vulnerabilityName": "OSGeo GeoServer XML Injection Vulnerability",
-      "dateAdded": "2026-11-27",
-      "dueDate": "2026-11-30",
-      "threatSignal": 75,
-      "movement24h": 715,
-      "movement7d": 1102,
-      "cvssScore": 8.6,
-      "epss": 0.71814,
-      "epssPercentile": 0.9945,
-      "knownRansomwareCampaignUse": "Unknown",
-      "networkExploitable": true,
-      "publicExploit": false,
-      "noPrivilegesRequired": true,
-      "shortDescription": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored query. This vulnerability can be chained with CVE-2026-129244, CVE-2026-129243, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
-      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-120705"
-    },
-    {
       "cveID": "CVE-2026-129243",
       "vendorProject": "OSGeo",
       "product": "GeoServer",
@@ -92,8 +83,8 @@
       "dateAdded": "2026-11-27",
       "dueDate": "2026-11-30",
       "threatSignal": 70,
-      "movement24h": 821,
-      "movement7d": 816,
+      "movement24h": 0,
+      "movement7d": 818,
       "cvssScore": 8.8,
       "epss": 0.39579,
       "epssPercentile": 0.9869,
@@ -105,6 +96,27 @@
       "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-129243"
     },
     {
+      "cveID": "CVE-2026-120705",
+      "vendorProject": "OSGeo",
+      "product": "GeoServer",
+      "technology": "Enterprise Software",
+      "vulnerabilityName": "OSGeo GeoServer XML Injection Vulnerability",
+      "dateAdded": "2026-11-27",
+      "dueDate": "2026-11-30",
+      "threatSignal": 75,
+      "movement24h": 0,
+      "movement7d": 712,
+      "cvssScore": 8.6,
+      "epss": 0.71814,
+      "epssPercentile": 0.9945,
+      "knownRansomwareCampaignUse": "Unknown",
+      "networkExploitable": true,
+      "publicExploit": false,
+      "noPrivilegesRequired": true,
+      "shortDescription": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored query. This vulnerability can be chained with CVE-2026-129244, CVE-2026-129243, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
+      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-120705"
+    },
+    {
       "cveID": "CVE-2026-123890",
       "vendorProject": "Broadcom",
       "product": "VMware vCenter",
@@ -113,8 +125,8 @@
       "dateAdded": "2026-11-20",
       "dueDate": "2026-11-23",
       "threatSignal": 79,
-      "movement24h": 1,
-      "movement7d": 644,
+      "movement24h": 0,
+      "movement7d": 645,
       "cvssScore": 9.8,
       "epss": 0.74637,
       "epssPercentile": 0.99517,
@@ -134,8 +146,8 @@
       "dateAdded": "2026-12-16",
       "dueDate": "2026-12-19",
       "threatSignal": 78,
-      "movement24h": 1,
-      "movement7d": 483,
+      "movement24h": 0,
+      "movement7d": 485,
       "cvssScore": 7.5,
       "epss": 0.80107,
       "epssPercentile": 0.99627,
@@ -155,8 +167,8 @@
       "dateAdded": "2022-01-10",
       "dueDate": "2022-07-10",
       "threatSignal": 80,
-      "movement24h": 1,
-      "movement7d": 317,
+      "movement24h": 0,
+      "movement7d": 316,
       "cvssScore": 8.1,
       "epss": 0.70269,
       "epssPercentile": 0.99411,
@@ -176,7 +188,7 @@
       "dateAdded": "2024-09-09",
       "dueDate": "2024-09-30",
       "threatSignal": 79,
-      "movement24h": 1,
+      "movement24h": 0,
       "movement7d": 304,
       "cvssScore": 9.8,
       "epss": 0.45335,
@@ -197,8 +209,8 @@
       "dateAdded": "2021-11-03",
       "dueDate": "2022-05-03",
       "threatSignal": 69,
-      "movement24h": -3,
-      "movement7d": 250,
+      "movement24h": -1,
+      "movement7d": 251,
       "cvssScore": 7.8,
       "epss": 0.62617,
       "epssPercentile": 0.99233,
@@ -219,7 +231,7 @@
       "dueDate": "2026-07-13",
       "threatSignal": 81,
       "movement24h": 0,
-      "movement7d": 244,
+      "movement7d": 245,
       "cvssScore": 10.0,
       "epss": 0.93205,
       "epssPercentile": 0.99837,
@@ -231,25 +243,25 @@
       "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-56291"
     },
     {
-      "cveID": "CVE-2019-1003029",
-      "vendorProject": "Jenkins",
-      "product": "Script Security Plugin",
-      "technology": "Security Tools",
-      "vulnerabilityName": "Jenkins Script Security Plugin Sandbox Bypass Vulnerability",
-      "dateAdded": "2022-04-25",
-      "dueDate": "2022-05-16",
-      "threatSignal": 79,
-      "movement24h": 1,
-      "movement7d": 231,
-      "cvssScore": 9.9,
-      "epss": 0.96727,
-      "epssPercentile": 0.99884,
+      "cveID": "CVE-2024-57968",
+      "vendorProject": "Advantive",
+      "product": "VeraCore",
+      "technology": "Other",
+      "vulnerabilityName": "Advantive VeraCore Unrestricted File Upload Vulnerability",
+      "dateAdded": "2025-03-10",
+      "dueDate": "2025-03-31",
+      "threatSignal": 68,
+      "movement24h": -2,
+      "movement7d": 218,
+      "cvssScore": 8.8,
+      "epss": 0.48222,
+      "epssPercentile": 0.98926,
       "knownRansomwareCampaignUse": "Unknown",
       "networkExploitable": true,
-      "publicExploit": false,
+      "publicExploit": true,
       "noPrivilegesRequired": false,
-      "shortDescription": "Jenkins Script Security Plugin contains a protection mechanism failure, allowing an attacker to bypass the sandbox.",
-      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2019-1003029"
+      "shortDescription": "Advantive VeraCore contains an unrestricted file upload vulnerability that allows a remote unauthenticated attacker to upload files to unintended folders via upload.apsx.",
+      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2024-57968"
     }
   ],
   "highestSignals": [
@@ -283,8 +295,8 @@
       "dateAdded": "2026-12-22",
       "dueDate": "2026-12-25",
       "threatSignal": 70,
-      "movement24h": -1,
-      "movement7d": 0,
+      "movement24h": 0,
+      "movement7d": 77,
       "cvssScore": 9.3,
       "epss": 0.03327,
       "epssPercentile": 0.89314,
@@ -296,6 +308,27 @@
       "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-138442"
     },
     {
+      "cveID": "CVE-2026-152654",
+      "vendorProject": "SonicWall",
+      "product": "SMA1000 Appliances",
+      "technology": "Network Edge / VPN",
+      "vulnerabilityName": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "dateAdded": "2026-12-28",
+      "dueDate": "2026-12-31",
+      "threatSignal": 69,
+      "movement24h": 0,
+      "movement7d": 0,
+      "cvssScore": 9.8,
+      "epss": 0.01991,
+      "epssPercentile": 0.81857,
+      "knownRansomwareCampaignUse": "Unknown",
+      "networkExploitable": true,
+      "publicExploit": false,
+      "noPrivilegesRequired": true,
+      "shortDescription": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.",
+      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-152654"
+    },
+    {
       "cveID": "CVE-2026-156441",
       "vendorProject": "Quantum",
       "product": "CatDV",
@@ -304,7 +337,7 @@
       "dateAdded": "2026-12-23",
       "dueDate": "2026-12-26",
       "threatSignal": 69,
-      "movement24h": 32,
+      "movement24h": -1,
       "movement7d": 0,
       "cvssScore": 9.1,
       "epss": 0.03033,
@@ -315,6 +348,27 @@
       "noPrivilegesRequired": true,
       "shortDescription": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
       "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-156441"
+    },
+    {
+      "cveID": "CVE-2026-139968",
+      "vendorProject": "Six Apart",
+      "product": "Movable Type",
+      "technology": "Other",
+      "vulnerabilityName": "Six Apart Movable Type Code Injection Vulnerability",
+      "dateAdded": "2026-12-28",
+      "dueDate": "2026-12-31",
+      "threatSignal": 68,
+      "movement24h": 0,
+      "movement7d": 0,
+      "cvssScore": 9.3,
+      "epss": 0.02231,
+      "epssPercentile": 0.83826,
+      "knownRansomwareCampaignUse": "Unknown",
+      "networkExploitable": true,
+      "publicExploit": false,
+      "noPrivilegesRequired": true,
+      "shortDescription": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-139968"
     },
     {
       "cveID": "CVE-2026-144980",
@@ -346,7 +400,7 @@
       "dateAdded": "2026-12-23",
       "dueDate": "2026-12-26",
       "threatSignal": 66,
-      "movement24h": -2,
+      "movement24h": -1,
       "movement7d": 0,
       "cvssScore": 8.1,
       "epss": 0.02174,
@@ -368,7 +422,7 @@
       "dueDate": "2026-12-25",
       "threatSignal": 64,
       "movement24h": -2,
-      "movement7d": 0,
+      "movement7d": 35,
       "cvssScore": 7.0,
       "epss": 0.01835,
       "epssPercentile": 0.80218,
@@ -378,13 +432,34 @@
       "noPrivilegesRequired": true,
       "shortDescription": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
       "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-145459"
+    },
+    {
+      "cveID": "CVE-2026-155261",
+      "vendorProject": "Rocket Software",
+      "product": "Rocket Terminal Emulator",
+      "technology": "Identity / Access",
+      "vulnerabilityName": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+      "dateAdded": "2026-12-28",
+      "dueDate": "2026-12-31",
+      "threatSignal": 63,
+      "movement24h": 0,
+      "movement7d": 0,
+      "cvssScore": 6.9,
+      "epss": 0.00584,
+      "epssPercentile": 0.49252,
+      "knownRansomwareCampaignUse": "Unknown",
+      "networkExploitable": true,
+      "publicExploit": false,
+      "noPrivilegesRequired": true,
+      "shortDescription": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.",
+      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-155261"
     }
   ],
   "observations": [
-    "CISA added 6 actively exploited vulnerabilities during the last 7 days.",
-    "Other is the most represented technology category among this week's new KEVs (3).",
-    "Six Apart has the most new KEV entries this week (2).",
-    "CVE-2026-132165 is the largest 7-day rank riser, up 1103 positions."
+    "CISA added 9 actively exploited vulnerabilities during the last 7 days.",
+    "Other is the most represented technology category among this week's new KEVs (4).",
+    "Six Apart has the most new KEV entries this week (3).",
+    "CVE-2026-132165 is the largest 7-day rank riser, up 1104 positions."
   ],
-  "executiveSummary": "CISA added 6 actively exploited vulnerabilities during the last 7 days. Other is the most represented technology category among this week's new KEVs (3). Six Apart has the most new KEV entries this week (2). CVE-2026-132165 is the largest 7-day rank riser, up 1103 positions."
+  "executiveSummary": "CISA added 9 actively exploited vulnerabilities during the last 7 days. Other is the most represented technology category among this week's new KEVs (4). Six Apart has the most new KEV entries this week (3). CVE-2026-132165 is the largest 7-day rank riser, up 1104 positions."
 }
