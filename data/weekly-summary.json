@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-29T20:01:04.477393+00:00",
-  "periodStart": "2026-12-23",
-  "periodEnd": "2026-12-29",
-  "newKEVs": 13,
+  "generatedAt": "2026-12-30T06:35:34.480354+00:00",
+  "periodStart": "2026-12-24",
+  "periodEnd": "2026-12-30",
+  "newKEVs": 11,
   "ransomwareLinkedNewKEVs": 0,
   "topVendors": [
     {
@@ -26,15 +26,7 @@
       "count": 1
     },
     {
-      "vendor": "ServiceNow",
-      "count": 1
-    },
-    {
       "vendor": "pluginsGLPI",
-      "count": 1
-    },
-    {
-      "vendor": "Apple",
       "count": 1
     },
     {
@@ -49,7 +41,7 @@
   "topTechnologies": [
     {
       "technology": "Other",
-      "count": 8
+      "count": 7
     },
     {
       "technology": "Identity / Access",
@@ -61,10 +53,6 @@
     },
     {
       "technology": "Enterprise Software",
-      "count": 1
-    },
-    {
-      "technology": "Operating Systems",
       "count": 1
     }
   ],
@@ -78,8 +66,8 @@
       "dateAdded": "2026-11-24",
       "dueDate": "2026-11-27",
       "threatSignal": 83,
-      "movement24h": -1,
-      "movement7d": 1103,
+      "movement24h": 0,
+      "movement7d": 1107,
       "cvssScore": 9.8,
       "epss": 0.93866,
       "epssPercentile": 0.99846,
@@ -99,8 +87,8 @@
       "dateAdded": "2026-11-27",
       "dueDate": "2026-11-30",
       "threatSignal": 70,
-      "movement24h": -4,
-      "movement7d": 814,
+      "movement24h": 1,
+      "movement7d": 819,
       "cvssScore": 8.8,
       "epss": 0.39579,
       "epssPercentile": 0.98692,
@@ -120,8 +108,8 @@
       "dateAdded": "2026-11-27",
       "dueDate": "2026-11-30",
       "threatSignal": 75,
-      "movement24h": -1,
-      "movement7d": 711,
+      "movement24h": 1,
+      "movement7d": 717,
       "cvssScore": 8.6,
       "epss": 0.71814,
       "epssPercentile": 0.9945,
@@ -141,8 +129,8 @@
       "dateAdded": "2026-11-20",
       "dueDate": "2026-11-23",
       "threatSignal": 79,
-      "movement24h": -2,
-      "movement7d": 643,
+      "movement24h": 0,
+      "movement7d": 647,
       "cvssScore": 9.8,
       "epss": 0.74637,
       "epssPercentile": 0.99517,
@@ -154,6 +142,27 @@
       "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-123890"
     },
     {
+      "cveID": "CVE-2026-125615",
+      "vendorProject": "Six Apart",
+      "product": "Movable Type",
+      "technology": "Other",
+      "vulnerabilityName": "Six Apart Movable Type OS Command Injection Vulnerability",
+      "dateAdded": "2026-12-23",
+      "dueDate": "2026-12-26",
+      "threatSignal": 85,
+      "movement24h": 0,
+      "movement7d": 601,
+      "cvssScore": 9.3,
+      "epss": 0.8246,
+      "epssPercentile": 0.99675,
+      "knownRansomwareCampaignUse": "Unknown",
+      "networkExploitable": true,
+      "publicExploit": false,
+      "noPrivilegesRequired": true,
+      "shortDescription": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-125615"
+    },
+    {
       "cveID": "CVE-2024-37152",
       "vendorProject": "Argo Project",
       "product": "Argo CD",
@@ -162,8 +171,8 @@
       "dateAdded": "2026-12-16",
       "dueDate": "2026-12-19",
       "threatSignal": 78,
-      "movement24h": -2,
-      "movement7d": 483,
+      "movement24h": 0,
+      "movement7d": 484,
       "cvssScore": 7.5,
       "epss": 0.80107,
       "epssPercentile": 0.99627,
@@ -183,8 +192,8 @@
       "dateAdded": "2022-01-10",
       "dueDate": "2022-07-10",
       "threatSignal": 80,
-      "movement24h": -2,
-      "movement7d": 314,
+      "movement24h": 0,
+      "movement7d": 313,
       "cvssScore": 8.1,
       "epss": 0.70269,
       "epssPercentile": 0.99412,
@@ -204,7 +213,7 @@
       "dateAdded": "2024-09-09",
       "dueDate": "2024-09-30",
       "threatSignal": 79,
-      "movement24h": -2,
+      "movement24h": 0,
       "movement7d": 302,
       "cvssScore": 9.8,
       "epss": 0.45335,
@@ -225,8 +234,8 @@
       "dateAdded": "2026-11-18",
       "dueDate": "2026-11-21",
       "threatSignal": 84,
-      "movement24h": 300,
-      "movement7d": 296,
+      "movement24h": 0,
+      "movement7d": 295,
       "cvssScore": 9.8,
       "epss": 0.99476,
       "epssPercentile": 0.99943,
@@ -246,8 +255,8 @@
       "dateAdded": "2021-11-03",
       "dueDate": "2022-05-03",
       "threatSignal": 69,
-      "movement24h": -4,
-      "movement7d": 248,
+      "movement24h": 1,
+      "movement7d": 253,
       "cvssScore": 7.8,
       "epss": 0.62617,
       "epssPercentile": 0.99234,
@@ -257,27 +266,6 @@
       "noPrivilegesRequired": false,
       "shortDescription": "Microsoft Windows contains a spoofing vulnerability when Windows incorrectly validates file signatures, allowing an attacker to bypass security features and load improperly signed files.",
       "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2020-1464"
-    },
-    {
-      "cveID": "CVE-2026-56291",
-      "vendorProject": "Balbooa",
-      "product": "Forms",
-      "technology": "Other",
-      "vulnerabilityName": "Balbooa Forms Unrestricted Upload of File with Dangerous Type Vulnerability",
-      "dateAdded": "2026-07-10",
-      "dueDate": "2026-07-13",
-      "threatSignal": 81,
-      "movement24h": -2,
-      "movement7d": 243,
-      "cvssScore": 10.0,
-      "epss": 0.93205,
-      "epssPercentile": 0.99837,
-      "knownRansomwareCampaignUse": "Unknown",
-      "networkExploitable": true,
-      "publicExploit": true,
-      "noPrivilegesRequired": true,
-      "shortDescription": "Balbooa Forms contains an unrestricted upload of file with dangerous type vulnerability that allows an unauthenticated arbitrary file upload which could allow uploading of executable files leading to full RCE.",
-      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-56291"
     }
   ],
   "highestSignals": [
@@ -291,7 +279,7 @@
       "dueDate": "2026-12-26",
       "threatSignal": 85,
       "movement24h": 0,
-      "movement7d": 0,
+      "movement7d": 601,
       "cvssScore": 9.3,
       "epss": 0.8246,
       "epssPercentile": 0.99675,
@@ -387,27 +375,6 @@
       "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-139968"
     },
     {
-      "cveID": "CVE-2026-138442",
-      "vendorProject": "ServiceNow",
-      "product": "ServiceNow AI Platform",
-      "technology": "Other",
-      "vulnerabilityName": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
-      "dateAdded": "2026-12-22",
-      "dueDate": "2026-12-25",
-      "threatSignal": 70,
-      "movement24h": -4,
-      "movement7d": 73,
-      "cvssScore": 9.3,
-      "epss": 0.03327,
-      "epssPercentile": 0.89325,
-      "knownRansomwareCampaignUse": "Unknown",
-      "networkExploitable": true,
-      "publicExploit": false,
-      "noPrivilegesRequired": true,
-      "shortDescription": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (\u201cunsafe reflection\u201d) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
-      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-138442"
-    },
-    {
       "cveID": "CVE-2026-156441",
       "vendorProject": "Quantum",
       "product": "CatDV",
@@ -416,8 +383,8 @@
       "dateAdded": "2026-12-23",
       "dueDate": "2026-12-26",
       "threatSignal": 69,
-      "movement24h": -4,
-      "movement7d": 0,
+      "movement24h": 1,
+      "movement7d": 79,
       "cvssScore": 9.1,
       "epss": 0.03033,
       "epssPercentile": 0.88287,
@@ -437,7 +404,7 @@
       "dateAdded": "2026-12-29",
       "dueDate": "2027-01-01",
       "threatSignal": 67,
-      "movement24h": 0,
+      "movement24h": 1,
       "movement7d": 0,
       "cvssScore": 8.9,
       "epss": 0.00685,
@@ -458,8 +425,8 @@
       "dateAdded": "2026-12-23",
       "dueDate": "2026-12-26",
       "threatSignal": 67,
-      "movement24h": -5,
-      "movement7d": 0,
+      "movement24h": 1,
+      "movement7d": 60,
       "cvssScore": 8.7,
       "epss": 0.01298,
       "epssPercentile": 0.72126,
@@ -479,8 +446,8 @@
       "dateAdded": "2026-12-23",
       "dueDate": "2026-12-26",
       "threatSignal": 66,
-      "movement24h": -4,
-      "movement7d": 0,
+      "movement24h": 0,
+      "movement7d": 54,
       "cvssScore": 8.1,
       "epss": 0.02174,
       "epssPercentile": 0.83412,
@@ -490,13 +457,34 @@
       "noPrivilegesRequired": false,
       "shortDescription": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
       "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-156442"
+    },
+    {
+      "cveID": "CVE-2026-155261",
+      "vendorProject": "Rocket Software",
+      "product": "Rocket Terminal Emulator",
+      "technology": "Identity / Access",
+      "vulnerabilityName": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+      "dateAdded": "2026-12-28",
+      "dueDate": "2026-12-31",
+      "threatSignal": 63,
+      "movement24h": 1,
+      "movement7d": 0,
+      "cvssScore": 6.9,
+      "epss": 0.01396,
+      "epssPercentile": 0.74061,
+      "knownRansomwareCampaignUse": "Unknown",
+      "networkExploitable": true,
+      "publicExploit": false,
+      "noPrivilegesRequired": true,
+      "shortDescription": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.",
+      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-155261"
     }
   ],
   "observations": [
-    "CISA added 13 actively exploited vulnerabilities during the last 7 days.",
-    "Other is the most represented technology category among this week's new KEVs (8).",
+    "CISA added 11 actively exploited vulnerabilities during the last 7 days.",
+    "Other is the most represented technology category among this week's new KEVs (7).",
     "Six Apart has the most new KEV entries this week (3).",
-    "CVE-2026-132165 is the largest 7-day rank riser, up 1103 positions."
+    "CVE-2026-132165 is the largest 7-day rank riser, up 1107 positions."
   ],
-  "executiveSummary": "CISA added 13 actively exploited vulnerabilities during the last 7 days. Other is the most represented technology category among this week's new KEVs (8). Six Apart has the most new KEV entries this week (3). CVE-2026-132165 is the largest 7-day rank riser, up 1103 positions."
+  "executiveSummary": "CISA added 11 actively exploited vulnerabilities during the last 7 days. Other is the most represented technology category among this week's new KEVs (7). Six Apart has the most new KEV entries this week (3). CVE-2026-132165 is the largest 7-day rank riser, up 1107 positions."
 }
