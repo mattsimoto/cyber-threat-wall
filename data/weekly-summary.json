@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-31T19:53:43.885135+00:00",
-  "periodStart": "2026-12-25",
-  "periodEnd": "2026-12-31",
+  "generatedAt": "2027-01-01T07:00:53.504581+00:00",
+  "periodStart": "2026-12-26",
+  "periodEnd": "2027-01-01",
   "newKEVs": 16,
   "ransomwareLinkedNewKEVs": 0,
   "topVendors": [
@@ -18,15 +18,15 @@
       "count": 1
     },
     {
-      "vendor": "Validator",
-      "count": 1
-    },
-    {
       "vendor": "SonicWall",
       "count": 1
     },
     {
       "vendor": "Six Apart",
+      "count": 1
+    },
+    {
+      "vendor": "Validator",
       "count": 1
     },
     {
@@ -38,11 +38,11 @@
       "count": 1
     },
     {
-      "vendor": "Broadcom",
+      "vendor": "Rocket Software",
       "count": 1
     },
     {
-      "vendor": "Rocket Software",
+      "vendor": "Broadcom",
       "count": 1
     }
   ],
@@ -100,7 +100,7 @@
       "dueDate": "2026-11-30",
       "threatSignal": 75,
       "movement24h": 0,
-      "movement7d": 716,
+      "movement7d": 715,
       "cvssScore": 8.6,
       "epss": 0.71814,
       "epssPercentile": 0.99452,
@@ -141,7 +141,7 @@
       "dateAdded": "2026-12-16",
       "dueDate": "2026-12-19",
       "threatSignal": 78,
-      "movement24h": 1,
+      "movement24h": 0,
       "movement7d": 624,
       "cvssScore": 7.5,
       "epss": 0.80107,
@@ -163,7 +163,7 @@
       "dueDate": "2022-07-10",
       "threatSignal": 80,
       "movement24h": 0,
-      "movement7d": 316,
+      "movement7d": 315,
       "cvssScore": 8.1,
       "epss": 0.70269,
       "epssPercentile": 0.99413,
@@ -184,7 +184,7 @@
       "dueDate": "2024-09-30",
       "threatSignal": 79,
       "movement24h": 0,
-      "movement7d": 305,
+      "movement7d": 304,
       "cvssScore": 9.8,
       "epss": 0.45335,
       "epssPercentile": 0.9886,
@@ -204,8 +204,8 @@
       "dateAdded": "2026-11-18",
       "dueDate": "2026-11-21",
       "threatSignal": 84,
-      "movement24h": 1,
-      "movement7d": 296,
+      "movement24h": 0,
+      "movement7d": 295,
       "cvssScore": 9.8,
       "epss": 0.99685,
       "epssPercentile": 0.9995,
@@ -226,7 +226,7 @@
       "dueDate": "2022-05-03",
       "threatSignal": 69,
       "movement24h": 0,
-      "movement7d": 251,
+      "movement7d": 249,
       "cvssScore": 7.8,
       "epss": 0.62617,
       "epssPercentile": 0.99237,
@@ -247,7 +247,7 @@
       "dueDate": "2026-07-13",
       "threatSignal": 81,
       "movement24h": 0,
-      "movement7d": 244,
+      "movement7d": 243,
       "cvssScore": 10.0,
       "epss": 0.93205,
       "epssPercentile": 0.99838,
@@ -267,8 +267,8 @@
       "dateAdded": "2025-03-10",
       "dueDate": "2025-03-31",
       "threatSignal": 68,
-      "movement24h": -3,
-      "movement7d": 216,
+      "movement24h": 0,
+      "movement7d": 214,
       "cvssScore": 8.8,
       "epss": 0.48222,
       "epssPercentile": 0.98931,
@@ -303,27 +303,6 @@
       "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2020-15175"
     },
     {
-      "cveID": "CVE-2026-161211",
-      "vendorProject": "Validator",
-      "product": "Nu.Validator",
-      "technology": "Other",
-      "vulnerabilityName": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
-      "dateAdded": "2026-12-29",
-      "dueDate": "2027-01-01",
-      "threatSignal": 70,
-      "movement24h": 0,
-      "movement7d": 0,
-      "cvssScore": 9.8,
-      "epss": 0.06258,
-      "epssPercentile": 0.93966,
-      "knownRansomwareCampaignUse": "Unknown",
-      "networkExploitable": true,
-      "publicExploit": false,
-      "noPrivilegesRequired": true,
-      "shortDescription": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
-      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-161211"
-    },
-    {
       "cveID": "CVE-2026-152654",
       "vendorProject": "SonicWall",
       "product": "SMA1000 Appliances",
@@ -331,8 +310,8 @@
       "vulnerabilityName": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
       "dateAdded": "2026-12-28",
       "dueDate": "2026-12-31",
-      "threatSignal": 70,
-      "movement24h": 0,
+      "threatSignal": 71,
+      "movement24h": 47,
       "movement7d": 0,
       "cvssScore": 9.8,
       "epss": 0.0739,
@@ -352,8 +331,8 @@
       "vulnerabilityName": "Six Apart Movable Type Code Injection Vulnerability",
       "dateAdded": "2026-12-28",
       "dueDate": "2026-12-31",
-      "threatSignal": 70,
-      "movement24h": 0,
+      "threatSignal": 71,
+      "movement24h": 47,
       "movement7d": 0,
       "cvssScore": 9.3,
       "epss": 0.09362,
@@ -364,6 +343,27 @@
       "noPrivilegesRequired": true,
       "shortDescription": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
       "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-139968"
+    },
+    {
+      "cveID": "CVE-2026-161211",
+      "vendorProject": "Validator",
+      "product": "Nu.Validator",
+      "technology": "Other",
+      "vulnerabilityName": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+      "dateAdded": "2026-12-29",
+      "dueDate": "2027-01-01",
+      "threatSignal": 70,
+      "movement24h": -2,
+      "movement7d": 0,
+      "cvssScore": 9.8,
+      "epss": 0.06258,
+      "epssPercentile": 0.93966,
+      "knownRansomwareCampaignUse": "Unknown",
+      "networkExploitable": true,
+      "publicExploit": false,
+      "noPrivilegesRequired": true,
+      "shortDescription": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
+      "url": "https://mattsimoto.github.io/cyber-threat-wall/?cve=CVE-2026-161211"
     },
     {
       "cveID": "CVE-2026-13403",

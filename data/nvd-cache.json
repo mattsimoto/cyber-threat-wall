@@ -24019,7 +24019,7 @@
     "noPrivilegesRequired": true
   },
   "CVE-2026-104286": {
-    "fetchedAt": "2026-12-02T02:40:46.085795+00:00",
+    "fetchedAt": "2027-01-01T07:00:46.043771+00:00",
     "cvssScore": 9.8,
     "cvssVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
     "cvssVersion": "3.1",
@@ -25131,7 +25131,7 @@
     "noPrivilegesRequired": true
   },
   "CVE-2026-125160": {
-    "fetchedAt": "2026-12-02T02:40:33.384955+00:00",
+    "fetchedAt": "2027-01-01T06:59:38.252899+00:00",
     "cvssScore": 6.3,
     "cvssVector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:A/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
     "cvssVersion": "4.0",
